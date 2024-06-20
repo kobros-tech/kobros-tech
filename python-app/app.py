@@ -1,6 +1,12 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, make_response
 
 app = Flask(__name__)
+
+@app.route("/sitemap")
+def sitemap():
+    resp = make_response(render_template('sitemap.xml', username='Alkobrosly'))
+    resp.headers['Content-type'] = 'text/xml; charset=utf-8'
+    return resp
 
 @app.route("/")
 def index():
@@ -13,6 +19,10 @@ def about():
 @app.route("/services")
 def services():
     return render_template("services.html")
+
+@app.route("/checkout")
+def checkout():
+    return render_template("checkout.html")
 
 @app.route("/contact")
 def contact():
