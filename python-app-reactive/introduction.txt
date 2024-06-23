@@ -1,0 +1,18 @@
+We are an ampitious entity which seeks to provide customers with the highest quality services and the most recent.
+
+We can build light single page websites that are the most advanced to minimize loading and give the customer interactive experience.
+Common frameworks for user interface reactivity are: Vue.js, React, and the most recent and powerful OWL.
+
+We are also specialized in managing and administrating VPS Linux servers on the cloud or in the client side.
+
+We focus mainly on ERP customers who need most of our services, and especiall who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.
+
+We offer an affordable package for who need to install Odoo ERP including: 
+	installing the system on virtual environment which is best practice to run multiple projects in the same time.
+	Protect the database from any outside attacks, we can enable only a specific IP to access the database.
+	maximize the speed of Odoo server on the cloud by 10 times faster
+	install and enable NGINX web server which is a firewall to protect the server gates, and also is a proxy server which enables you to integrate the website with many servers, and also it has caching functionality which saves time in load on the client side and helps in incrasing browsing speed.
+	add a custom domain to the Odoo web app, and enable the SSL certificate which can be renewed every 3 months
+	
+All of the above package is offered for only 60 USD, and for specific needs other than odoo it is offered at low prices too.
+
