@@ -12,14 +12,17 @@ export class DialogModal extends Component {
                     
                     <!-- modal header -->
                     <div class="modal-header">
+
+                        <t t-slot="dialog_header"/>
+
                         <button id="small_button_close" aria-label="Close" data-dismiss="modal" class="close" type="button"><span aria-hidden="true">×</span></button>
                     </div><!-- end of modal header -->
 
                     <!-- modal body -->
                     <div class="modal-body">
-                        <div>
-                            <t t-slot="dialog_body"/>
-                        </div>
+                        
+                        <t t-slot="dialog_body"/>
+                        
                     </div><!-- end of modal body -->
                 
                     <!-- modal footer -->
