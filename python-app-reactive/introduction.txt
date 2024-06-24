@@ -1,7 +1,7 @@
-We are an ampitious entity which seeks to provide customers with the highest quality services and the most recent.
+We are an ampitious entity which seeks to provide customers with the highest quality and the most recent services.
 
-We can build light single page websites that are the most advanced to minimize loading and give the customer interactive experience.
-Common frameworks for user interface reactivity are: Vue.js, React, and the most recent and powerful OWL.
+We can build light single page websites &amp; applications that are the most advanced to minimize loading and to give the customer interactive experience.
+Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.
 
 We are also specialized in managing and administrating VPS Linux servers on the cloud or in the client side.
 

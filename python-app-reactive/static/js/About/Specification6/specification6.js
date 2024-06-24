@@ -8,30 +8,69 @@ export class Specification6 extends Component {
 
                 <!-- container -->
                 <div class="container-fluid">
-					<div class="align-counter-6-inf-cols row">
-						<div class="counter-6-inf-left2 col-lg-6">
-						</div>
-						<div class="counter-6-inf-right counter-6-inf-right2 col-lg-6">
-                            <h3 class="hny-title">Design &amp; Development</h3>
-                            <p class="pr-lg-5">Ea consequuntur illum facere aperiam sequi optio consectetur adipisicing elitFuga, suscipit totam animi consequatur saepe blanditiis.Lorem ipsum dolor sit amet,Ea consequuntur illum facere aperiam sequi optio consectetur adipisicing elit. Fuga, suscipit totam animi consequatur saepe blanditiis.</p>
 
-                            <div class="calltoaction-text-info mt-lg-5 mt-4">
+                    <!-- row -->
+					<div class="align-counter-6-inf-cols row">
+
+                        <!-- col -->
+						<div class="counter-6-inf-left2 col-lg-6">
+						</div><!-- end of col -->
+						
+                        <!-- col -->
+                        <div class="counter-6-inf-right counter-6-inf-right2 col-lg-6">
+                            <h3 class="hny-title">ERP System Design &amp; Development</h3>
+                            <p class="pr-lg-5" style="font-size: 20px">
+                                Install your Odoo ERP system on the cloud for both versions: 
+                                <ul style="font-size: 18px">
+                                    <li>Community</li>
+                                    <li>Enterprise</li>
+                                </ul>
+                            </p>
+                            <p class="pr-lg-5" style="font-size: 20px">
+                                Create two virtual environments for your business app: 
+                                <ul style="font-size: 18px">
+                                    <li>a real one for production</li>
+                                    <li>a perfect copy staging one for testing</li>
+                                </ul>
+                            </p>
+                            <p class="pr-lg-5" style="font-size: 20px">
+                                In addition, because our team members contribute to Odoo Community development, we can handle challenges that your ERP system face and we can solve any bugs with your system including: 
+                                <ul style="font-size: 18px">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <li>frontend issues</li>
+                                            <li>backend issues</li>    
+                                            <li>operating system issues</li>
+                                        </div>
+                                        <div class="col-6">
+                                            <li>cybersecurity issues</li>
+                                            <li>loading time issues</li>
+                                        </div>
+                                    </div>
+                                </ul>
+                            </p>
+
+
+                            <div class="calltoaction-text-info mt-lg-4 mt-3">
                                 <div class="column-1">
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Data Analytics</a>
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Technical SEO</a>
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Digital Marketing</a>
+                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Operating System Adinistration</a>
+                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Installing &amp; Upgrading &amp; Creating Modules</a>
+                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Digital Marketing Tools</a>
                                 </div>
                                 <div class="column-1">
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Report Analysis</a>
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Data Development</a>
+                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Report Analysis &amp; Report Design </a>
+                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Data Analysis with Interactive Dashboard</a>
+                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Bug Fixing &amp; Issue Solving</a>
                                 </div>
                             </div>
                             <div class="buttons">
                                 <a href="blog-single.html" class="read-more-btn btn">Read More</a>
                                 <a href="blog-single.html" class="read-more-btn2 btn">More Info</a>
                             </div>
-						</div>
-					</div>
+						</div><!-- end of col -->
+					
+                    </div><!-- end of row -->
+
                 </div><!-- end of container -->
                 
             </div>

@@ -13,10 +13,10 @@ export class BriefSection6 extends Component {
                             </h3>
                         </div>
                         <div class="content-gd col-lg-4">
-                            <p style="font-size: 20px">We are an ampitious entity which seeks to provide customers with the highest quality services and the most recent.</p>
+                            <p style="font-size: 20px">We are an ampitious entity which seeks to provide customers with the highest quality and the most recent services.</p>
                             <p style="font-size: 20px">
-                                We can build light single page websites that are the most advanced to minimize loading and give the customer interactive experience.
-                                Common frameworks for user interface reactivity are: Vue.js, React, and the most recent and powerful OWL.
+                            We can build light single page websites &amp; applications that are the most advanced to minimize loading and to give the customer interactive experience.
+                            Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.
                             </p>  
                         </div>
                         <div class="content-gd col-lg-4">
@@ -54,8 +54,8 @@ export class BriefSection6 extends Component {
                             </li>
                         </ul>
                         <br/>
-                        <h5 class="hny-title">All of the above package is offered for <strong>only 60 USD</strong>, and for specific needs other than odoo it is offered at competitive prices too.</h5>
-                        <h5 class="hny-title">In order to apply tasks, our technical services are offered at <strong>2 USD per hour</strong> only.</h5>
+                        <h5 class="hny-title">All of the above package is offered for <strong>only 99.9 USD</strong>, and for specific needs other than odoo it is offered at competitive prices too.</h5>
+                        <h5 class="hny-title">In order to apply tasks, our technical services are offered at <strong>4.9 USD per hour</strong> only.</h5>
                     </div>	 
                 </div>
             </div>

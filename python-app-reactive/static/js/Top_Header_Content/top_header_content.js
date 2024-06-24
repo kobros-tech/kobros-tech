@@ -37,7 +37,7 @@ export class TopHeaderContent extends Component {
                     <div class="container-fluid">
                         <!-- if logo is image enable this    -->
                         <a class="navbar-brand" href="/">
-                            <img src="static/images/icon.png" alt="kobros-tech" title="kobros-tech" style="height:35px;" />
+                            <img src="static/images/icon_large.png" alt="kobros-tech" title="kobros-tech" style="height:35px;" />
                         </a>
                         <a class="navbar-brand" href="/">
                             <!-- <span class="fa fa-podcast" aria-hidden="true"></span> -->

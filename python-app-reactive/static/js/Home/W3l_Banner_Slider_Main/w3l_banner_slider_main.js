@@ -18,7 +18,7 @@ export class W3lBannerSliderMain extends Component {
                                     <div class="carousel-caption">
                                         
                                             <h3>Creative <span class="b-ck">Agency </span></h3>
-                                            <p>We will turn your problems into your advantages</p>
+                                            <p>We are always up-to-date to the most recent technologies</p>
                                             <a href="/about" class="banner-btn btn">Read More</a>
                                     </div>
                                 </div>
@@ -27,7 +27,7 @@ export class W3lBannerSliderMain extends Component {
                                 <div class="container">
                                     <div class="carousel-caption">
                                         <h3>Smart <span class="b-ck"> Selection </span></h3>
-                                        <p>We are experts in design, development &amp; implementation</p>
+                                        <p>We are experts in system design, development &amp; implementation</p>
                                         <a href="/about" class="banner-btn btn">Read More</a>
                                     </div>
                                 </div>
@@ -45,7 +45,7 @@ export class W3lBannerSliderMain extends Component {
                                 <div class="container">
                                     <div class="carousel-caption">
                                             <h3>Digital <span class="b-ck">Solutions</span></h3>
-                                            <p>We are experts in design, development &amp; implementation</p>
+                                            <p>Overcome blocks in your path to success by applying the smartest &amp; the most affordable solutions</p>
                                             <a href="/about" class="banner-btn btn">Read More</a>
                                     </div>
                                 </div>

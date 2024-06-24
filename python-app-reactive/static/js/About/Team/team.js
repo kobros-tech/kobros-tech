@@ -31,7 +31,7 @@ export class Team extends Component {
                                     <div class="overlay-team">
                                         <div class="team-details text-center">
                                                 <div class="socials mt-20">
-                                                        <a href="#">
+                                                        <a href="https://facebook.com/mohamed.alkobrosly">
                                                             <span class="fa fa-facebook-f"></span>
                                                         </a>
                                                         <!-- <a href="#">
@@ -46,7 +46,7 @@ export class Team extends Component {
                                                         <a href="https://github.com/kobros-tech/">
                                                             <span class="fa fa-github"></span>
                                                         </a>
-                                                        <a href="https://www.linkedin.com/company/kobros-tech/">
+                                                        <a href="https://linkedin.com/in/mohamed-alkobrosly">
                                                             <span class="fa fa-linkedin"></span>
                                                         </a>
                                                     </div>

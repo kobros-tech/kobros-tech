@@ -16,7 +16,7 @@ export class Specification6 extends Component {
                                     <span class="fa fa-pencil-square-o"></span>
                                 </div>
                                 <div class="specification-info">	
-                                    <h6><a href="#">Design &amp; Developing</a></h6>
+                                    <h6><a href="#">ERP System Design &amp; Development</a></h6>
                                     <p>We can customize, fix isuues, and build modules for your Django or Odoo app.</p>
                                 </div>
                                         

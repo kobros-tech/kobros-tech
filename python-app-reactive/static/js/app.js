@@ -169,7 +169,7 @@ function getGooglePaymentsClient() {
  * Display a Google Pay payment button after confirmation of the viewer's
  * ability to pay.
  */
-function onGooglePayLoaded() {
+export function onGooglePayLoaded() {
   const paymentsClient = getGooglePaymentsClient();
   paymentsClient.isReadyToPay(getGoogleIsReadyToPayRequest())
       .then(function(response) {
@@ -196,6 +196,8 @@ function addGooglePayButton() {
   const button =
       paymentsClient.createButton({
         onClick: onGooglePaymentButtonClicked,
+        buttonType: "checkout",
+        buttonSizeMode: "fill",
         allowedPaymentMethods: [baseCardPaymentMethod]
       });
   document.getElementById('container').appendChild(button);

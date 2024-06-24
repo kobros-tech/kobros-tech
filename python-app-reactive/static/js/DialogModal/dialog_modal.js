@@ -35,14 +35,14 @@ export class DialogModal extends Component {
         </div><!-- end of modal -->    
     `
     
-    // static props = {
-    //     data_obj: { 
-    //         type: Object, 
-    //         id: {
-    //             type: Number,
-    //         },
-    //     },
-    //     slots: { type: Object, optional: true, }
-    // }
+    static props = {
+        data_obj: { 
+            type: Object, 
+            id: {
+                type: Number,
+            },
+        },
+        slots: { type: Object, optional: true, }
+    }
 }
 
