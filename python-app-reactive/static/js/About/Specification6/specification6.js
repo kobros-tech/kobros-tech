@@ -21,35 +21,40 @@ export class Specification6 extends Component {
                             <h3 class="hny-title">ERP System Design &amp; Development</h3>
                             <p class="pr-lg-5" style="font-size: 20px">
                                 Install your Odoo ERP system on the cloud for both versions: 
-                                <ul style="font-size: 18px">
-                                    <li>Community</li>
-                                    <li>Enterprise</li>
-                                </ul>
                             </p>
+                            <p class="pr-lg-5" style="font-size: 18px">
+                                <div class="row">
+                                    <div class="col-lg-6 column">🔷 Community</div>
+                                    <div class="col-lg-6 column">🔶 Enterprise</div>
+                                </div>
+                            </p>
+    
                             <p class="pr-lg-5" style="font-size: 20px">
                                 Create two virtual environments for your business app: 
-                                <ul style="font-size: 18px">
-                                    <li>a real one for production</li>
-                                    <li>a perfect copy staging one for testing</li>
-                                </ul>
                             </p>
-                            <p class="pr-lg-5" style="font-size: 20px">
-                                In addition, because our team members contribute to Odoo Community development, we can handle challenges that your ERP system face and we can solve any bugs with your system including: 
-                                <ul style="font-size: 18px">
-                                    <div class="row">
-                                        <div class="col-6">
-                                            <li>frontend issues</li>
-                                            <li>backend issues</li>    
-                                            <li>operating system issues</li>
-                                        </div>
-                                        <div class="col-6">
-                                            <li>cybersecurity issues</li>
-                                            <li>loading time issues</li>
-                                        </div>
-                                    </div>
-                                </ul>
+                            <p class="pr-lg-5" style="font-size: 18px">
+                                <div class="row">
+                                    <div class="col-lg-6 column">🧚 a real one for production</div>
+                                    <div class="col-lg-6 column">🧞 a copy staging one for testing</div>
+                                </div>
                             </p>
 
+                            <p class="pr-lg-5" style="font-size: 20px">
+                                In addition, because our team members contribute to Odoo Community development, we can handle challenges that your ERP system face and we can solve any bugs with your system including: 
+                            </p>
+                            <p class="pr-lg-5" style="font-size: 18px">
+                                <div class="row">
+                                    <div class="col-lg-6 column">
+                                        <span>🚧 frontend issues</span><br/>
+                                        <span>🚧 backend issues</span><br/>
+                                        <span>🚧 operating system issues</span><br/>
+                                    </div>
+                                    <div class="col-lg-6 column">
+                                        <span>🚧 cybersecurity issues</span><br/>
+                                        <span>🚧 loading time issues</span><br/>
+                                    </div>
+                                </div>
+                            </p>
 
                             <div class="calltoaction-text-info mt-lg-4 mt-3">
                                 <div class="column-1">

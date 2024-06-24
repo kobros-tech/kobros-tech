@@ -53,8 +53,8 @@ export class Team extends Component {
                                         </div>
                                     </div>
                                 </div>
-                                <h6 class="team-title">Aunto Apu</h6>
-                                <p>android developer</p>
+                                <h6 class="team-title">Mohamed Alkobrosli</h6>
+                                <p>web developer</p>
                             </div>
                         </div><!-- end team member -->
                     

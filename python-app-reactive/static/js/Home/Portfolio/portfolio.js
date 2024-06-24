@@ -156,8 +156,8 @@ export class Portfolio extends Component {
         DialogModal, 
     }
     
-        images = useState(Images.slice(0));
-        categories = useState(Categories.slice(0));
+    images = useState(Images.slice(0));
+    categories = useState(Categories.slice(0));
     
     setup() {
         this.all_categs = true;
