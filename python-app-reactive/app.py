@@ -1,12 +1,49 @@
 from flask import Flask, render_template, make_response
+import json
 
 app = Flask(__name__)
 
 @app.route("/sitemap")
 def sitemap():
-    resp = make_response(render_template('sitemap.xml', username='Alkobrosly'))
-    resp.headers['Content-type'] = 'text/xml; charset=utf-8'
-    return resp
+    response = make_response(render_template('sitemap.xml', username='Alkobrosly'))
+    response.headers['Content-type'] = 'text/xml; charset=utf-8'
+    return response
+
+@app.route("/manifest.webmanifest")
+def webmanifest():
+    # response = make_response(render_template('sitemap.xml', username='Alkobrosly'))
+
+    manifest = {
+        "name": "kobros-tech for web services & solutions",
+        "short_name": "kobros-tech",
+        "description": "Web application that enables our customers to easily inspect updates and offers in our website",
+        "display": "standalone",
+        "background_color": "#ffffff",
+        "theme_color": "#000000",
+        "icons": [
+            {
+                "src": "/static/images/favicon.ico",
+                "sizes": "48x48"
+            },
+            {
+                "src": "/static/images/android-chrome-192x192.png",
+                "sizes": "192x192",
+                "type": "image/png"
+            },
+            {
+                "src": "/static/images/android-chrome-512x512.png",
+                "sizes": "512x512",
+                "type": "image/png"
+            }
+        ]
+    }
+
+    body = json.dumps(manifest)
+    response = make_response(body, [
+        ('Content-Type', 'application/manifest+json'),
+    ])
+
+    return response
 
 @app.route("/")
 def index():

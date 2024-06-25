@@ -1,6 +1,6 @@
 const { Component, xml, onWillStart, onMounted } = owl;
 import { DialogModal } from "../../DialogModal/dialog_modal.js";
-import { onGooglePayLoaded } from "../../app.js";
+// import { onGooglePayLoaded } from "../../app.js";
 
 export class PaymentMethods extends Component {
     static template = xml/* xml */ `
@@ -142,7 +142,13 @@ export class PaymentMethods extends Component {
 			    </div><!-- end of container -->
             
 		    </div>
-	    </section>    
+	    </section>
+
+        <script src="static/js/app.js"></script>
+
+        <script async=""
+        src="https://pay.google.com/gp/p/js/pay.js"
+        onload="onGooglePayLoaded()"></script>
     `
 
     static components = {
@@ -171,10 +177,7 @@ export class PaymentMethods extends Component {
         },
     ]
 
-    setup() {    
-        onMounted(() => {
-            this.onGooglePayLoaded = new onGooglePayLoaded;
-        });
+    setup() {
     }
 }
 

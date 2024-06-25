@@ -169,7 +169,7 @@ function getGooglePaymentsClient() {
  * Display a Google Pay payment button after confirmation of the viewer's
  * ability to pay.
  */
-export function onGooglePayLoaded() {
+function onGooglePayLoaded() {
   const paymentsClient = getGooglePaymentsClient();
   paymentsClient.isReadyToPay(getGoogleIsReadyToPayRequest())
       .then(function(response) {
