@@ -9,7 +9,7 @@ def sitemap():
     response.headers['Content-type'] = 'text/xml; charset=utf-8'
     return response
 
-@app.route("/site.webmanifest")
+@app.route("/manifest.webmanifest")
 def webmanifest():
     # response = make_response(render_template('sitemap.xml', username='Alkobrosly'))
 
