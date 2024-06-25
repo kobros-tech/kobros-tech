@@ -11,8 +11,7 @@ def sitemap():
 
 @app.route("/manifest.webmanifest")
 def webmanifest():
-    # response = make_response(render_template('sitemap.xml', username='Alkobrosly'))
-
+    
     manifest = {
         "name": "kobros-tech for web services & solutions",
         "short_name": "kobros-tech",
