@@ -1,0 +1,33 @@
+server {
+        listen 80;
+
+        location /odoo/ {
+                # include proxy_params;
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_pass http://localhost:8069/;
+        }
+
+        location / {
+            include proxy_params;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_pass http://localhost:8000/;
+        }
+
+        location /profile/ {
+            include proxy_params;
+            proxy_pass http://localhost:8001/;
+        }
+
+        # letsencrypt folder to which certbot will write files
+        location /.well-known/acme-challenge/ {
+                root /letsencrypt/;
+        }
+
+        # common gzip
+
+        gzip_types text/css text/scss text/plain text/xml
+        application/xml application/json application/javascript;
+        gzip on;
+}

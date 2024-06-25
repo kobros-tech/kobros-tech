@@ -1,4 +1,5 @@
 const { Component, xml } = owl;
+import { useStore } from "../store.js";
 
 export class Specification6 extends Component {
     static template = xml/* xml */ `
@@ -58,14 +59,14 @@ export class Specification6 extends Component {
 
                             <div class="calltoaction-text-info mt-lg-4 mt-3">
                                 <div class="column-1">
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Operating System Adinistration</a>
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Installing &amp; Upgrading &amp; Creating Modules</a>
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Digital Marketing Tools</a>
+                                    <a href="#content1"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Operating System Adinistration</a>
+                                    <a href="#content1"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Installing &amp; Upgrading &amp; Creating Modules</a>
+                                    <a href="#content1"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Digital Marketing Tools</a>
                                 </div>
                                 <div class="column-1">
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Report Analysis &amp; Report Design </a>
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Data Analysis with Interactive Dashboard</a>
-                                    <a href="#feature"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Bug Fixing &amp; Issue Solving</a>
+                                    <a href="#content1"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Report Analysis &amp; Report Design </a>
+                                    <a href="#content1"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Data Analysis with Interactive Dashboard</a>
+                                    <a href="#content1" t-att-data-for_input_id="sections[3].id" t-on-click="checkInput"><span class="fa fa-snowflake-o" aria-hidden="true"></span> Bug Fixing &amp; Issue Solving</a>
                                 </div>
                             </div>
                             <div class="buttons">
@@ -82,5 +83,14 @@ export class Specification6 extends Component {
         </section>
     `
 
+    setup() {
+        this.store = useStore();
+        this.sections = this.store.storeSections;
+    }
+
+    checkInput(ev) {
+        let id = ev.target.dataset.for_input_id;
+        this.store.checkInput(id);
+    }
 }
 
