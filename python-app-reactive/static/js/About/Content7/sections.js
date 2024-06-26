@@ -28,6 +28,7 @@ export let Sections = [
                     <div class="col-lg-6 column">
                         <span class="mr-4">💱 API serving Apps</span><br/>
                         <span class="mr-4">📉 Data Analysis Apps</span><br/>
+                        <span class="mr-4">📨 Mailing servers Apps</span><br/>
                     </div>
                 </div>  
             </p>

@@ -14,25 +14,26 @@ export class ServicesInBrief extends Component {
                         <!-- col -->
 					    <div class="col-lg-6 ser-hny-grids">
 						    <h3 class="hny-title">What We Do <span class="dot-1">.</span></h3>
-						    <p>
-                                Aliquam blandit vel sapien eget aliquam. Phasellus eget volutpat et, libero justo
-							    pulvinar et. Lorem ipsum dolor sit amet,Ea consequuntur .Ea consequuntur illum
-							    facere aperiam sequi optio elit.
-                            </p>
+						    <p>We can build light single page websites &amp; applications that are the most advanced to minimize loading and to give the customer interactive experience. Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.</p>
 						
                             <!-- row -->
                             <div class="row sub-hny-grids mt-lg-5 mt-4">
 							    <div class="col-md-6 subhny-gd mt-md-0 mt-4">
-								    <h5>Strategy &amp; Research.</h5>
-								    <p>Dolor sed amet illum ut facere sed aperiam sequi optio consectetur.</p>
+								    <h5>Customization &amp; Development.</h5>
+								    <p>We focus mainly on ERP customers who need most of our services, and especiall who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.</p>
 							    </div>
 							    <div class="col-md-6 subhny-gd mt-md-0 mt-4">
-								    <h5>Design &amp; Development.</h5>
-								    <p>Aperiam sequi init consequuntur illum, libero justo pulvinar et.</p>
+								    <h5>Systems Administration &amp; Bug Fixing.</h5>
+								    <p>We can solve any bugs with your system including:</p>
+									<p>🔸 frontend issues</p>
+									<p>🔸 backend issues</p>
+									<p>🔸 operating system issues</p>
+									<p>🔸 cybersecurity issues</p>
+									<p>🔸 loading time issues</p>
 							    </div>
 						    </div><!-- end of row -->
 
-						    <a href="#" class="read-more-btn btn mt-lg-5 mt-4">Read More</a>
+						    <a href="http://blog.kobros-tech.com" class="read-more-btn btn mt-lg-5 mt-4">Read More</a>
 					    </div><!-- end of col -->
 
                         <!-- col -->

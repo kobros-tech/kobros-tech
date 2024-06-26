@@ -8,13 +8,10 @@ class Store {
     checkInput(id) {
         id = Number(id);
 
-        console.log("Will Check Input with ID:", id);
-
         const uncheck_index = this.storeSections.findIndex((input) => input.checked === true);
         const check_index = this.storeSections.findIndex((section) => section.id === id);
 
-        console.log("Will Uncheck Input with ID:", this.storeSections[uncheck_index].id);
-
+        // toggle sections
         this.storeSections[uncheck_index].checked = false;
         this.storeSections[check_index].checked = true;
 
@@ -23,11 +20,6 @@ class Store {
             let checked = section.checked;
             return { id, checked };
         })
-
-        console.log(result);
-        console.log(this.storeSections[uncheck_index].checked);
-
-        console.log("uncheck_index", uncheck_index, "check_index", check_index);
     }
 }
 

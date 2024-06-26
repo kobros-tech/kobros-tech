@@ -78,7 +78,7 @@ const Images = [
     {
         id: 7,
         src: "static/images/p13_2.png",
-        description: "Connect Odoo with your business email via SMTP/IMAP, , to send emails with sale orders/invoices and receive emails with signed invoices from customers",
+        description: "Connect Odoo with your business email via SMTP/IMAP, to send emails with sale orders/invoices and receive emails with signed invoices from customers",
         cat_id: 5,
     },
     {

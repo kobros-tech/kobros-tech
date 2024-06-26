@@ -4,13 +4,13 @@ export class ContactForm extends Component {
     static template = xml/* xml */ `
         <!-- /contact-form -->
 	    <section class="w3l-contact-main">
-		    <div class="contact-infhny py-5">
+		    <div class="contact-infhny py-2">
 			
                 <!-- container -->
                 <div class="container">
 
                     <!-- row -->
-                    <div class="contact-grids row py-lg-5">
+                    <div class="contact-grids row py-lg-2">
                         
                         <!-- col -->
                         <div class="contact-left col-lg-6">
@@ -54,9 +54,9 @@ export class ContactForm extends Component {
 
 		    </div>
 		
-            <div class="map-hny">
+            <!-- <div class="map-hny">
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3411.0851347730663!2d32.27158021466705!3d31.246066467762635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xd73ebc1faa02e235!2zMzHCsDE0JzQ1LjgiTiAzMsKwMTYnMjUuNiJF!5e0!3m2!1sen!2sus!4v1648345726438!5m2!1sen!2sus" style="border:0" allowfullscreen=""></iframe>
-            </div>
+            </div> -->
 	    </section>
 	    <!-- //contact-form -->
     `

@@ -23,7 +23,7 @@ export class Content7 extends Component {
 							    <a href="#URL">
 								    <img src="static/images/bg1.jpg" class="img-fluid" alt="" />
                                     <div class="boxhny-content">
-                                        <h3 class="title">Title here</h3>
+                                        <h3 class="title">Knowledge is Power</h3>
                                     </div>
 							    </a>
 						    </div>
@@ -37,7 +37,7 @@ export class Content7 extends Component {
                                 <a href="#URL">
                                     <img src="static/images/bg2.jpg" class="img-fluid" alt="" />
                                     <div class="boxhny-content">
-                                        <h3 class="title">Title here</h3>
+                                        <h3 class="title">Flexible with Tech Updates</h3>
                                     </div>
                                 </a>
                             </div>
@@ -50,7 +50,7 @@ export class Content7 extends Component {
                                 <a href="#URL">
                                     <img src="static/images/bg3.jpg" class="img-fluid" alt="" />
                                     <div class="boxhny-content">
-                                        <h3 class="title">Title here</h3>
+                                        <h3 class="title">Start from the Top of the Pyramid</h3>
                                     </div>
                                 </a>
                             </div>
@@ -63,7 +63,7 @@ export class Content7 extends Component {
                                 <a href="#URL">
                                     <img src="static/images/bg4.jpg" class="img-fluid" alt="" />
                                     <div class="boxhny-content">
-                                        <h3 class="title">Title here</h3>
+                                        <h3 class="title">Customer are Our Family</h3>
                                     </div>
                                 </a>
                             </div>

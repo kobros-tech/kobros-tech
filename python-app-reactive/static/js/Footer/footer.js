@@ -54,12 +54,15 @@ export class Footer extends Component {
                         <!-- col -->
                         <div class="sub-one-left col-lg-4 col-md-6 mt-lg-0 mt-md-5">
                             <h6>Subscribe to our Newsletter </h6>
-                            <form action="#" method="post" class="footer-newsletter">
+                            
+                            <!-- <form action="#" method="post" class="footer-newsletter">
                                 <div class="">
                                     <input type="email" name="email" class="form-input" placeholder="Enter your email.." />
                                 </div>
                                 <button type="submit" class="btn">Subscribe</button>
-                            </form>
+                            </form> -->
+
+                            <div class="powr-form-builder" id="bbab5bfa_1719361430"></div><script src="https://www.powr.io/powr.js?platform=html"></script>
                         </div><!-- end of col -->
                     
                     </div><!-- end of row -->
@@ -79,9 +82,9 @@ export class Footer extends Component {
                         <!-- col -->
                         <div class="columns col-lg-6">
                             <ul class="social footer">
-                                <li><a href="#"><span class="fa fa-facebook" aria-hidden="true"></span></a></li>
+                                <li><a href="https://www.facebook.com/people/kobros-tech/61561209673066/"><span class="fa fa-facebook" aria-hidden="true"></span></a></li>
                                 <li><a href="https://www.linkedin.com/company/kobros-tech/"><span class="fa fa-linkedin" aria-hidden="true"></span></a></li>
-                                <!-- <li><a href="#"><span class="fa fa-twitter" aria-hidden="true"></span></a></li> -->
+                                <li><a href="https://x.com/kobros_tech"><span class="fa fa-twitter" aria-hidden="true"></span></a></li>
                                 <!-- <li><a href="#"><span class="fa fa-google" aria-hidden="true"></span></a></li> -->
                                 <li><a href="https://github.com/kobros-tech/"><span class="fa fa-github" aria-hidden="true"></span></a></li>
                             </ul>

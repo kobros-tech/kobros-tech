@@ -26,22 +26,16 @@ export class Content7 extends Component {
                 <!-- container -->
                 <div class="container py-lg-5">
                     
-			        <div class="content-info-tabs">
-                        <input t-attf-id="tab{{ sections[0].id }}" type="radio" name="tabs" checked="true"/>
-                        <label class="tabtle" t-attf-for="tab{{ sections[0].id }}"><t t-out="sections[0].title"/></label>
-
-                        <input t-attf-id="tab{{ sections[1].id }}" type="radio" name="tabs"/>
-                        <label class="tabtle" t-attf-for="tab{{ sections[1].id }}"><t t-out="sections[1].title"/></label>
+			        <div id="content_container" class="content-info-tabs">
                         
-                        <input t-attf-id="tab{{ sections[2].id }}" type="radio" name="tabs"/>
-                        <label class="tabtle" t-attf-for="tab{{ sections[2].id }}"><t t-out="sections[2].title"/></label>
-                        
-                        <input t-attf-id="tab{{ sections[3].id }}" t-att-data-input_id="sections[0].id" t-on-click="clickedInput" type="radio" name="tabs" t-att-checked="sections[3].checked? 'true': ''"/>
-                        <label class="tabtle" t-attf-for="tab{{ sections[3].id }}"><t t-out="sections[3].title"/></label>
+                        <t t-foreach="sections" t-as="section" t-key="section.id">
+                            <input t-attf-id="tab{{ section.id }}" type="radio" name="tabs"
+                                t-att-data-input_id="section.id" t-on-click="clickedInput" t-att-checked="section.checked? 'true': ''"/>
+                            <label class="tabtle" t-attf-for="tab{{ section.id }}"><t t-out="section.title"/></label>
+                        </t>
 
                         <t t-foreach="sections" t-as="section" t-key="section.id">
-                        
-                            <Section data_obj="section">
+                            <Section data_obj="section" t-if="section.checked === true">
                                 <t t-set-slot="section_description">
                                     <t t-out="section.content"/>
                                 </t>
@@ -49,8 +43,8 @@ export class Content7 extends Component {
                                     <img t-att-src="section.img_src" class="img-fluid" alt=""/>
                                 </t>
                             </Section>
-                    
                         </t>
+
                     </div>
 		        
                 </div><!-- end of container -->

@@ -19,7 +19,26 @@ Author URL: http://w3layouts.com
   <!-- Template CSS -->
 
   <!-- kobros -->
-  <link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"/>
+  <link rel="manifest" href="/manifest.json"/>
+
+  <!-- service worker definition -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/service-worker.js')
+        .then((registration) => {
+          console.log('ServiceWorker registration successful with scope: ', registration.scope);
+        }, 
+        (error) => {
+          console.log('ServiceWorker registration failed: ', error);
+        });
+      });
+    }
+  </script>
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  
   <script src="static/js/owl.js"></script>
   <!-- kobros -->
 </head>

@@ -20,7 +20,7 @@ export class Content6 extends Component {
                                 Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.
                             </p>
                             <div class="read">
-                                <a href="/about" class="read-more-btn btn">Read More</a>
+                                <a href="http://blog.kobros-tech.com" class="read-more-btn btn">Read More</a>
                             </div>	
                         </div>
                         <div class="col-lg-3 col-md-4 col-6 welcome-image">

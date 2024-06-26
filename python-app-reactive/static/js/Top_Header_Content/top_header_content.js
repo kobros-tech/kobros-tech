@@ -8,10 +8,10 @@ export class TopHeaderContent extends Component {
                     <div class="container-fluid">
                         <div class="row">
                             <div class="social-top col-lg-6">
-                                <li><a href="#"><span class="fa fa-facebook"></span></a></li>
+                                <li><a href="https://www.facebook.com/people/kobros-tech/61561209673066/"><span class="fa fa-facebook"></span></a></li>
                                 <li><a href="https://github.com/kobros-tech/" ><span class="fa fa-github"></span></a></li>
                                 <!-- <li><a href="#"><span class="fa fa-instagram"></span></a> </li> -->
-                                <!-- <li><a href="#"><span class="fa fa-twitter"></span></a></li> -->
+                                <li><a href="https://x.com/kobros_tech"><span class="fa fa-twitter"></span></a></li>
                                 <!-- <li><a href="#"><span class="fa fa-vimeo"></span></a> </li> -->
                                 <li>
                                     <a href="https://www.linkedin.com/company/kobros-tech/">

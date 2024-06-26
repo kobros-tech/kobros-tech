@@ -9,11 +9,11 @@ def sitemap():
     response.headers['Content-type'] = 'text/xml; charset=utf-8'
     return response
 
-@app.route("/manifest.webmanifest")
+@app.route("/manifest.json")
 def webmanifest():
     
     manifest = {
-        "name": "kobros-tech for web services & solutions",
+        "name": "kobros-tech for cloud services & solutions",
         "short_name": "kobros-tech",
         "description": "Web application that enables our customers to easily inspect updates and offers in our website",
         "display": "standalone",
@@ -43,6 +43,29 @@ def webmanifest():
     ])
 
     return response
+
+
+def _get_service_worker_content():
+    """ Returns a ServiceWorker javascript file scoped for the backend (aka. '/')
+    """
+    with open('./static/js/service_worker.js') as f:
+        body = f.read()
+        
+        return body
+
+@app.route("/service-worker.js")
+def service_worker():
+    body = _get_service_worker_content()
+    response = make_response(
+        body, 
+        [
+            ("Content-Type", "text/javascript"),
+            ("Service-Worker-Allowed", "/"),
+        ]
+    )
+
+    return response
+
 
 @app.route("/")
 def index():
