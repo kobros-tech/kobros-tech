@@ -1,0 +1,47 @@
+Run NGNIX on prot 80
+
+add this location in server property that listen to port 80
+
+# letsencrypt folder to which certbot will write files
+location /.well-known/acme-challenge/ {
+	root /letsencrypt/;
+}
+
+curl ifconfig.co
+
+apt-get update -y && apt-get install -y certbot
+
+create /letsencrypt with permissions to R W for everyone
+
+mkdir /letsencrypt
+chmod 777 /letsencrypt
+
+
+certbot certonly --webroot
+
+
+Certificate is saved at: /etc/letsencrypt/live/kobros-tech.com/fullchain.pem
+Key is saved at:         /etc/letsencrypt/live/kobros-tech.com/privkey.pem
+
+================================================================================================================================================================================
+
+sudo certbot certonly --manual -d *.<domain> -d <domain> --agree-tos --no-bootstrap --manual-public-ip-logging-ok --preferred-challenges dns-01 --server acme-v02.api.letsencrypt.org/directory
+
+sudo certbot certonly --manual -d *.kobros-tech.com -d kobros-tech.com --agree-tos --no-bootstrap --manual-public-ip-logging-ok --preferred-challenges dns-01 --webroot-path /letsencrypt
+
+DNS
+===
+Type	Name 									Data
+TXT 	_acme-challenge ==> _acme-challenge.kobros-tech.com		TTCdA79qtgANdMjsh-6z1dKSp_o0JLFoXibd2Ke3ijA
+
+
+Successfully received certificate.
+Certificate is saved at: /etc/letsencrypt/live/kobros-tech.com-0001/fullchain.pem
+Key is saved at:         /etc/letsencrypt/live/kobros-tech.com-0001/privkey.pem
+This certificate expires on 2024-09-26.
+These files will be updated when the certificate renews.
+
+NEXT STEPS:
+- This certificate will not be renewed automatically. Autorenewal of --manual certificates requires the use of an authentication hook script (--manual-auth-hook) but one was not provided. To renew this certificate, repeat this same certbot command before the certificate's expiry date.
+
+

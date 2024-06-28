@@ -1,0 +1,11 @@
+
+Feb 03 20:41:37 mx amavis[11861]: (11861-01) (!!)AV: ALL VIRUS SCANNERS FAILED
+Feb 03 20:41:38 mx amavis[11861]: (11861-01) Passed UNCHECKED {RelayedInbound}, [209.85.221.45]:59535 [209.85.221.45] ESMTP/ESMTP <alkobroslymo>
+Feb 03 20:43:01 mx amavis[11861]: (11861-02) (!)connect to /var/run/clamav/clamd.ctl failed, attempt #1: Can't connect to a UNIX socket /var/ru>
+Feb 03 20:43:02 mx amavis[11861]: (11861-02) (!)connect to /var/run/clamav/clamd.ctl failed, attempt #1: Can't connect to a UNIX socket /var/ru>
+Feb 03 20:43:02 mx amavis[11861]: (11861-02) (!)clamav-socket: All attempts (1) failed connecting to /var/run/clamav/clamd.ctl, retrying (2)
+Feb 03 20:43:08 mx amavis[11861]: (11861-02) (!)connect to /var/run/clamav/clamd.ctl failed, attempt #1: Can't connect to a UNIX socket /var/ru>
+Feb 03 20:43:08 mx amavis[11861]: (11861-02) (!)clamav-socket av-scanner FAILED: run_av error: Too many retries to talk to /var/run/clamav/clam>
+Feb 03 20:43:08 mx amavis[11861]: (11861-02) (!)WARN: all primary virus scanners failed, considering backups
+Feb 03 20:43:08 mx amavis[11861]: (11861-02) (!!)AV: ALL VIRUS SCANNERS FAILED
+Feb 03 20:43:08 mx amavis[11861]: (11861-02) Passed UNCHECKED {RelayedInternal}, ORIGINATING/MYNETS LOCAL [127.0.0.1]:40546 ESMTP/ESMTP <info@k>

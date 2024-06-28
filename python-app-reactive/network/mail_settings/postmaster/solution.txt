@@ -1,0 +1,27 @@
+# clamav stopping solution
+
+# for file not existed
+sudo touch /var/lib/clamav/clamd.sock
+sudo chown clamav:clamav /var/lib/clamav/clamd.sock
+
+# open configuration file and update this line
+/etc/clamav/clamd.conf
+LocalSocket /var/lib/clamav/clamd.sock
+
+sudo touch /run/clamav/clamd.sock
+sudo chown clamav:clamav /run/clamav/clamd.sock
+sudo systemctl restart clamav-daemon.service
+
+sudo systemctl stop clamav-freshclam.service
+sudo freshclam
+sudo systemctl start clamav-freshclam.service
+
+# make a swap to overcome the lack of memory
+dd if=/dev/zero of=/swapfile1 bs=1024 count=1048576
+chown root:root /swapfile1
+chmod 0600 /swapfile1
+mkswap /swapfile1
+swapon /swapfile1
+echo "/swapfile1 none swap sw 0 0" >> /etc/fstab
+
+sudo systemctl restart clamav-daemon.service
