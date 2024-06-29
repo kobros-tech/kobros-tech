@@ -24,10 +24,11 @@ export class ContactPeople extends Component {
 
                         <!-- col -->
                         <div class="contact-gridhny col-lg-4 my-lg-0 my-4">
-                            <div class="con-gridhny-inf">
+                            <div class="con-gridhny-inf text-center">
                                 <h6>Mohamed Alkobrosli</h6>
-                                <p>#37, 5th Floor, Al-Mosatahat St., Port-Said, Egypt.</p>
-                                <a href="mailto:alkobroslymohamed@gmail.com" class="link1 btn">alkobroslymohamed@gmail.com</a>
+                                <!-- <p>#37, 5th Floor, Al-Mosatahat St., Port-Said, Egypt.</p> -->
+                                <p>CRM Manager</p>
+                                <a href="mailto:info@kobros-tech.com" class="link1 btn">info@kobros-tech.com</a>
                             </div>
                         </div>
                         <!-- end of col -->

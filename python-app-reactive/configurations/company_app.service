@@ -1,0 +1,17 @@
+[Unit]
+Description=Company
+Requires=odoo.service
+After=network.target odoo.service
+
+[Service]
+Type=simple
+PermissionsStartOnly=true
+User=kobros
+Group=kobros
+WorkingDirectory=/home/kobros/Workspace/python-app
+ExecStart=/home/kobros/Workspace/python-app/py-env/bin/python3 /home/kobros/Workspace/python-app/py-env/bin/gunicorn wsgi:app
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

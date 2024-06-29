@@ -85,8 +85,11 @@ export class Footer extends Component {
                                 <li><a href="https://www.facebook.com/people/kobros-tech/61561209673066/"><span class="fa fa-facebook" aria-hidden="true"></span></a></li>
                                 <li><a href="https://www.linkedin.com/company/kobros-tech/"><span class="fa fa-linkedin" aria-hidden="true"></span></a></li>
                                 <li><a href="https://x.com/kobros_tech"><span class="fa fa-twitter" aria-hidden="true"></span></a></li>
-                                <!-- <li><a href="#"><span class="fa fa-google" aria-hidden="true"></span></a></li> -->
                                 <li><a href="https://github.com/kobros-tech/"><span class="fa fa-github" aria-hidden="true"></span></a></li>
+                                <li><a href="https://youtube.com/@kobros-tech/"><span class="fa fa-youtube-play"></span></a> </li>
+                                <li><a href="https://wa.me/254704836522"><span class="fa fa-whatsapp"></span></a> </li>
+                                <!-- <li><a href="#"><span class="fa fa-google" aria-hidden="true"></span></a></li> -->
+                                
                             </ul>
                         </div><!-- end of col -->
                 

@@ -1,0 +1,40 @@
+server {
+        listen 443 ssl http2;
+        listen [::]:443 ssl http2;
+        server_name web.kobros-tech.com;
+
+        ssl_certificate /etc/letsencrypt/live/kobros-tech.com-0001/fullchain.pem;
+        ssl_certificate_key /etc/letsencrypt/live/kobros-tech.com-0001/privkey.pem;
+        ssl_session_timeout 5m;
+
+        # log
+        access_log /var/log/nginx/odoo.access.log;
+        error_log /var/log/nginx/odoo.error.log;
+
+        # Redirect longpoll requests to odoo longpolling port
+        location /longpolling {
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-NginX-Proxy true;
+                proxy_pass http://odoochat;
+                proxy_ssl_session_reuse off;
+                proxy_set_header Host $http_host;
+                proxy_cache_bypass $http_upgrade;
+                proxy_redirect off;
+        }
+
+        location / {
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-NginX-Proxy true;
+                proxy_pass http://odoo;
+                proxy_ssl_session_reuse off;
+                proxy_set_header Host $http_host;
+                proxy_cache_bypass $http_upgrade;
+                proxy_redirect off;
+       }
+
+        # common gzip
+        gzip_types text/css text/scss text/plain text/xml application/xml application/json application/javascript;
+        gzip on;
+}

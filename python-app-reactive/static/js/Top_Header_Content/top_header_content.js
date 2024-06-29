@@ -9,15 +9,19 @@ export class TopHeaderContent extends Component {
                         <div class="row">
                             <div class="social-top col-lg-6">
                                 <li><a href="https://www.facebook.com/people/kobros-tech/61561209673066/"><span class="fa fa-facebook"></span></a></li>
-                                <li><a href="https://github.com/kobros-tech/" ><span class="fa fa-github"></span></a></li>
-                                <!-- <li><a href="#"><span class="fa fa-instagram"></span></a> </li> -->
-                                <li><a href="https://x.com/kobros_tech"><span class="fa fa-twitter"></span></a></li>
-                                <!-- <li><a href="#"><span class="fa fa-vimeo"></span></a> </li> -->
                                 <li>
                                     <a href="https://www.linkedin.com/company/kobros-tech/">
                                         <span class="fa fa-linkedin"></span>
                                     </a>
                                 </li>
+                                <li><a href="https://x.com/kobros_tech"><span class="fa fa-twitter"></span></a></li>
+                                <li><a href="https://github.com/kobros-tech/" ><span class="fa fa-github"></span></a></li>
+                                <!-- <li><a href="#"><span class="fa fa-instagram"></span></a> </li> -->
+                                
+                                <!-- <li><a href="#"><span class="fa fa-vimeo"></span></a> </li> -->
+                                
+                                <li><a href="https://youtube.com/@kobros-tech/"><span class="fa fa-youtube-play"></span></a> </li>
+                                <li><a href="https://wa.me/254704836522"><span class="fa fa-whatsapp"></span></a> </li>
                             </div>
                             <div class="accounts col-lg-6">
                                 <li class="top_li"><span class="fa fa-mobile"></span><a href="tel:+254 704836522">+254

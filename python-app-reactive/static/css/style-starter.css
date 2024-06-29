@@ -865,6 +865,10 @@ a.read-more-btn2.btn:hover {
   content: "";
 }
 
+.fa-x-twitter-square:before {
+  content: "";
+}
+
 .fa-facebook-square:before {
   content: "";
 }

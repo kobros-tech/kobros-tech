@@ -1,0 +1,48 @@
+upstream blogupstreams {
+        # Directs to the process with least number of connections.
+        least_conn;
+        server 216.239.32.21 max_fails=0 fail_timeout=10s;
+        server 216.239.34.21 max_fails=0 fail_timeout=10s;
+        server 216.239.36.21 max_fails=0 fail_timeout=10s;
+        server 216.239.38.21 max_fails=0 fail_timeout=10s;
+        keepalive 512;
+}
+
+upstream odoo {
+        least_conn;
+        server 127.0.0.1:8069 max_fails=0 fail_timeout=10s;
+        keepalive 512;
+}
+
+upstream odoochat {
+        least_conn;
+        server 127.0.0.1:8072 max_fails=0 fail_timeout=10s;
+        keepalive 512;
+}
+
+upstream company {
+        least_conn;
+        server 127.0.0.1:8000 max_fails=0 fail_timeout=10s;
+        keepalive 512;
+}
+
+upstream profile {
+        least_conn;
+        server 127.0.0.1:8072 max_fails=0 fail_timeout=10s;
+        keepalive 512;
+}
+
+server {
+        listen 80;
+        listen [::]:80;
+        server_name .kobros-tech.com;
+        rewrite ^(.*) https://$host$1 permanent;
+        # return 301 https://$server_name$request_uri;
+
+        # letsencrypt folder to which certbot will write files
+        location /.well-known/acme-challenge/ {
+                root /letsencrypt/;
+        }
+}
+
+include /etc/nginx/sites-available/*;
