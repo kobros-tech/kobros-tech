@@ -24,7 +24,7 @@ export class TopHeaderContent extends Component {
                                     704836522</a>
                                 </li>
 
-                                <li class="top_li"><span class="fa fa-envelope-o"></span><a href="mailto:alkobroslymohamed@gmail.com">Need help? Contact us via email</a>
+                                <li class="top_li"><span class="fa fa-envelope-o"></span><a href="mailto:info@kobros-tech.com">Need help? Contact us via email</a>
 
                                 </li>
                                 <li class="top_li1"><span class="fa fa-map-marker"></span> 37 Al-Mosatahat Street | Port-Said </li>
