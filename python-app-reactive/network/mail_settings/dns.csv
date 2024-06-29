@@ -3,6 +3,6 @@ A,mail,143.47.250.174,600,seconds
 CNAME,autoconfig,mail.kobros-tech.com.,600,seconds
 CNAME,autodiscover,mail.kobros-tech.com.,600,seconds
 TXT,@,v=spf1 mx ip4:143.47.250.174 ~all,1,hour
-MX,@,mx.kobros-tech.com. (Priority: 10),1,hour
+MX,@,mail.kobros-tech.com. (Priority: 10),1,hour
 TXT,dkim._domainkey.odoo,v=DKIM1;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqu3aRo9IdgzWs1bQi7IBPwrr6N9iJ/vz2KUqlx2jMi53lUQpMZfOmRPXc4oWhux1xwlNwXWawVhzn/9N7LJq8kKdf3IwI51ztk2k7ziG5KGem/E91uzWHxstUQO4pG6FC92PA1VUjpOzA+FJ0Ny0eTVtDRugoEyT1k59Jxz6b+XkmY47kcMp47P8UXrAVKf3wScvA1f6NgT2YfLe7PEzRVyCBJiKeIi5O32ODUVHr+9ArlWZzAMkXWsjINuxkHbvF6cFqoo8Ze3w61aDiuMVYSY5u1TrfHEQYVnUNF19nS6Nq6BjaHk27eq8/znPX7O3pcbrMRnMwfh7s4eFcIbLBwIDAQAB:3600,1,hour
 TXT,_dmarc,v=DMARC1; p=none; sp=none; adkim=s; aspf=s;,,
