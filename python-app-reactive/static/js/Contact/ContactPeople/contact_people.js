@@ -28,7 +28,7 @@ export class ContactPeople extends Component {
                                 <h6>Mohamed Alkobrosli</h6>
                                 <!-- <p>#37, 5th Floor, Al-Mosatahat St., Port-Said, Egypt.</p> -->
                                 <p>CRM Manager</p>
-                                <a href="mailto:info@kobros-tech.com" class="link1 btn">info@kobros-tech.com</a>
+                                <a href="mailto:mohamed@kobros-tech.com" class="link1 btn">mohamed@kobros-tech.com</a>
                             </div>
                         </div>
                         <!-- end of col -->

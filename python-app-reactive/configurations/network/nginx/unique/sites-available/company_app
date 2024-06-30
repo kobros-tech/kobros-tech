@@ -28,7 +28,7 @@ upstream company {
 
 upstream profile {
         least_conn;
-        server 127.0.0.1:8072 max_fails=0 fail_timeout=10s;
+        server 127.0.0.1:8001 max_fails=0 fail_timeout=10s;
         keepalive 512;
 }
 
@@ -45,4 +45,5 @@ server {
         }
 }
 
-include /etc/nginx/sites-available/*;
+include /etc/nginx/sites-available/company;
+include /etc/nginx/sites-available/other_servers/*;
