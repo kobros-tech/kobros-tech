@@ -1,0 +1,145 @@
+from flask import Flask, render_template, make_response, session
+import json
+
+# session
+from flask_session import Session
+
+app = Flask(__name__)
+
+# session
+app.config["SESSION_PERMANENT"] = False
+app.config["SESSION_TYPE"] = "filesystem"
+
+# Ensure templates are auto-reloaded
+app.config["TEMPLATES_AUTO_RELOAD"] = True
+
+Session(app)
+
+@app.route("/sitemap")
+def sitemap():
+    response = make_response(render_template('sitemap.xml', username='Alkobrosly'))
+    response.headers['Content-type'] = 'text/xml; charset=utf-8'
+    return response
+
+@app.route("/manifest.json")
+def webmanifest():
+    
+    manifest = {
+        "name": "kobros-tech for cloud services & solutions",
+        "short_name": "kobros-tech",
+        "description": "Web application that enables our customers to easily inspect updates and offers in our website",
+        "display": "standalone",
+        "background_color": "#ffffff",
+        "theme_color": "#000000",
+        "icons": [
+            {
+                "src": "/static/images/favicon.ico",
+                "sizes": "48x48"
+            },
+            {
+                "src": "/static/images/android-chrome-192x192.png",
+                "sizes": "192x192",
+                "type": "image/png"
+            },
+            {
+                "src": "/static/images/android-chrome-512x512.png",
+                "sizes": "512x512",
+                "type": "image/png"
+            }
+        ]
+    }
+
+    body = json.dumps(manifest)
+    response = make_response(body, [
+        ('Content-Type', 'application/manifest+json'),
+    ])
+
+    return response
+
+
+def _get_service_worker_content():
+    """ Returns a ServiceWorker javascript file scoped for the backend (aka. '/')
+    """
+    with open('./static/js/service_worker.js') as f:
+        body = f.read()
+        
+        return body
+
+@app.route("/service-worker.js")
+def service_worker():
+    body = _get_service_worker_content()
+    response = make_response(
+        body, 
+        [
+            ("Content-Type", "text/javascript"),
+            ("Service-Worker-Allowed", "/"),
+        ]
+    )
+
+    return response
+
+
+@app.route("/set/lang", defaults={'lang': 'en'})
+@app.route("/set/lang/<lang>")
+def set_language(lang):
+    allowed_langs = ['en', 'fr', 'ar']
+    data = {
+            'lang': 'en',
+        }
+    
+    if lang in allowed_langs:
+        session['lang'] = lang
+        data['lang'] = session['lang']
+
+        
+    body = json.dumps(data)
+    response = make_response(body, [
+        ('Content-Type', 'application/json'),
+    ])
+
+    return response
+
+
+@app.route("/get/lang")
+def get_language():
+    print("Session:", session)
+
+    data = {}
+
+    try:
+        data['lang'] = session['lang']
+    except KeyError:
+        data['lang'] = "en"
+
+    print("Show language:", data['lang'])
+
+    body = json.dumps(data)
+    response = make_response(body, [
+        ('Content-Type', 'application/json'),
+    ])
+
+    return response
+
+
+@app.route("/")
+def index():
+     return render_template('index.html')
+
+@app.route("/about")
+def about():
+    return render_template("about.html")
+
+@app.route("/services")
+def services():
+    return render_template("services.html")
+
+@app.route("/checkout")
+def checkout():
+    return render_template("checkout.html")
+
+@app.route("/contact")
+def contact():
+    return render_template("contact.html")
+
+if __name__ == "__main__":
+ app.run(debug=True,host="0.0.0.0")

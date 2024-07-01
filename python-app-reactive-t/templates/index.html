@@ -1,0 +1,66 @@
+<!--
+Author: W3layouts
+Author URL: http://w3layouts.com
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Kobros-tech is a Corporate Providing Odoo ERP Web Development | VPS Hosting Administration | Code Customization | Author Mohamed Alkobrosli</title>
+    <!-- add icon link -->
+    <link rel="icon" href="static/images/icon_small.png" type="image/x-icon">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="static/css/style-starter.css">
+    <!-- Template CSS -->
+    <link href="//fonts.googleapis.com/css?family=Poppins:100,300,400,500,500i,600,700&display=swap" rel="stylesheet">
+    <!-- Template CSS -->
+
+    <!-- kobros -->
+    <link rel="manifest" href="/manifest.json"/>
+
+    <!-- service worker definition -->
+    <script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/service-worker.js')
+        .then((registration) => {
+            console.log('ServiceWorker registration successful with scope: ', registration.scope);
+        }, 
+        (error) => {
+            console.log('ServiceWorker registration failed: ', error);
+        });
+        });
+    }
+    </script>
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <script src="static/js/owl.js"></script>
+    <!-- kobros -->
+</head>
+<body>
+    
+    <!-- kobros -->
+    <script src="static/js/Home/main.js" type="module"></script>
+    <!-- kobros -->
+
+</body>
+</html>
+
+
+<script src="static/js/jquery-3.3.1.min.js"></script>
+<!-- disable body scroll which navbar is in active -->
+<script>
+    $(function () {
+        $('.navbar-toggler').click(function () {
+            $('body').toggleClass('noscroll');
+        })
+    });
+</script>
+
+<script src="static/js/popper.min.js"></script>
+<script src="static/js/bootstrap.min.js"></script>
