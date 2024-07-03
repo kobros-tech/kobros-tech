@@ -1,0 +1,10 @@
+.btn-hd {
+    background: #1e2d4e;
+    padding: 10px 10px;
+}
+
+.dropdown-menu {
+    background: #25375f;
+    transform: translateX(-25px);
+    min-width: 1rem;
+}

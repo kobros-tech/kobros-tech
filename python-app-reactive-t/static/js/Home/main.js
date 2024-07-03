@@ -1,21 +1,48 @@
-const { mount } = owl;
+const { mount, App, useState, reactive } = owl;
 import { Root } from "./home.js";
+import { createStore } from "./store.js";
+import { getLang } from "../Translation/server_calls.js";
+import { FR_Translations } from "./lt_fr.js";
 
 // -------------------------------------------------------------------------
 // Setup
 // -------------------------------------------------------------------------
 
-async function getLang() {
-    const response = await fetch("/get/lang");
-    const data = await response.json();
-    if (!data.lang) {
-        throw new Error("Error while fetching session language");
+// Translations
+const translations = {
+    'Need help? Contact us via email': "Je suit",
+    firewall: "bonjour",
+};
+
+const env = {
+    store: createStore(),
+};
+
+// export const translateFn = reactive({});
+
+async function setup() {
+
+    const sessionLang = await getLang();
+
+    let translateFn = {};
+
+    console.log("LANGUAGE:", sessionLang);
+
+    if (sessionLang === 'fr') {
+            translateFn = (str) => {
+                console.log("Translating:");
+                console.log(str);
+
+                return FR_Translations[str] || str;
+            };
     }
-    console.log(data, typeof(data));
-    return data.lang;
+    else {
+        console.log("Not translating");
+        translateFn = (str) => str;
+    }
+
+    const app = new App(Root, { dev: true, env, translateFn });
+    app.mount(document.body);
 }
 
-getLang();
-
-const env = { store: "" };
-mount(Root, document.body, { dev: true, env });
+setup();

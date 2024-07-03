@@ -19,8 +19,8 @@ export class BriefSection6 extends Component {
                         <div class="content-gd col-lg-4">
                             <p style="font-size: 20px">We are an ampitious entity which seeks to provide customers with the highest quality and the most recent services.</p>
                             <p style="font-size: 20px">
-                            We can build light single page websites &amp; applications that are the most advanced to minimize loading and to give the customer interactive experience.
-                            Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.
+                                <span>We can build light single page websites &amp; applications that are the most advanced to minimize loading and to give the customer interactive experience. </span>
+                                <span>Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.</span>
                             </p>  
                         </div>
                         <div class="content-gd col-lg-4">
@@ -103,7 +103,7 @@ export class BriefSection6 extends Component {
                                     </div>
                                     <div class="content-gd col-11">
                                         <p class="content-para" style="font-size: 24px">
-                                        <strong>create staging environment</strong> which is a perfect copy of the actual system, the this is the best practice to protect the database from damage at the time of trying new modules, installing updates and upgrades, and also trying some implementation without interfering with the production system. 
+                                        <strong>create staging environment</strong> which is a perfect copy of the actual system, this is the best practice to protect the database from damage at the time of trying new modules, installing updates and upgrades, and also trying some implementation without interfering with the production system. 
                                         </p>
                                     </div>
                                 </div>

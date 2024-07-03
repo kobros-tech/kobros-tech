@@ -1,4 +1,4 @@
-const { Component, xml, onWillStart, useRef, onMounted, useState, useEnv } = owl;
+const { Component, xml, onWillStart,useRef, onMounted, useState, useEnv } = owl;
 import { TopHeaderContent } from "../Top_Header_Content/top_header_content.js";
 import { W3lBannerSliderMain } from "./W3l_Banner_Slider_Main/w3l_banner_slider_main.js";
 import { BriefSection6 } from "./Brief_Section_6/brief_section_6.js";
@@ -36,4 +36,5 @@ export class Root extends Component {
     };
 
     homeIsActive = true;
+
 }

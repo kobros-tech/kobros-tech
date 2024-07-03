@@ -1,4 +1,5 @@
 const { Component, xml } = owl;
+import { Translation } from "../Translation/translation.js";
 
 export class TopHeaderContent extends Component {
     static template = xml/* xml */ `
@@ -34,21 +35,8 @@ export class TopHeaderContent extends Component {
                                 <li class="top_li1"><span class="fa fa-map-marker"></span> 37 Al-Mosatahat Street | Port-Said </li>
 
                                 <li class="top_li1">
-                                    <div class="btn-group dropleft">
-                                        <a class="btn btn-sm btn-secondary btn-outline-secondary dropdown-toggle" 
-                                            role="button" id="dropdownMenuLink" 
-                                            data-toggle="dropdown" aria-haspopup="true" 
-                                            aria-expanded="false">
-                                            <span class="fa fa-language"></span>
-                                        </a>
-
-                                        <div class="dropdown-menu" style="background: #212529" aria-labelledby="dropdownMenuLink">
-                                            <a class="dropdown-item" href="#">Action</a>
-                                            <a class=" dropdown-item" href="#">Reaction</a>
-                                        </div>
-                                    </div>
+                                    <Translation/>
                                 </li>
-                                
                             </div>
                         </div>
                     </div>
@@ -99,6 +87,9 @@ export class TopHeaderContent extends Component {
 
         </section>
     `
+    static components = {
+        Translation,
+    }
 
     static props = {
         homeIsActive: { 
