@@ -1,5 +1,6 @@
-const { Component, xml, useState } = owl;
+const { Component, xml, useState, onWillStart, onWillPatch } = owl;
 import { DialogModal } from "../../DialogModal/dialog_modal.js";
+import { t } from "../main.js";
 
 // categories
 const Categories = [
@@ -161,6 +162,17 @@ export class Portfolio extends Component {
     
     setup() {
         this.all_categs = true;
+        // this.store = useStore();
+
+        onWillStart(async () => {
+            this.categories.map(async (c) => {
+                console.log(c.description);
+                c.description = await t(c.description);
+                console.log(c.description);
+            });
+        });
+
+        // onWillPatch();
     }
 
     filterSingleCat(ev) {

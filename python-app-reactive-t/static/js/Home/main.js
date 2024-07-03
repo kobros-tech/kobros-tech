@@ -3,30 +3,32 @@ import { Root } from "./home.js";
 import { createStore } from "./store.js";
 import { getLang } from "../Translation/server_calls.js";
 import { FR_Translations } from "./lt_fr.js";
+import { useStore } from "../Translation/server_calls.js";
 
 // -------------------------------------------------------------------------
 // Setup
 // -------------------------------------------------------------------------
 
-// Translations
-const translations = {
-    'Need help? Contact us via email': "Je suit",
-    firewall: "bonjour",
-};
-
 const env = {
     store: createStore(),
 };
 
-// export const translateFn = reactive({});
+// Translation function for dynamic string values
+export async function t(str) {
+    const sessionLang = await getLang();
+
+    if (sessionLang === 'fr') {
+        return FR_Translations[str] || str;
+    }
+    else {
+        return str;
+    }
+}
 
 async function setup() {
 
     const sessionLang = await getLang();
-
     let translateFn = {};
-
-    console.log("LANGUAGE:", sessionLang);
 
     if (sessionLang === 'fr') {
             translateFn = (str) => {
@@ -37,7 +39,6 @@ async function setup() {
             };
     }
     else {
-        console.log("Not translating");
         translateFn = (str) => str;
     }
 

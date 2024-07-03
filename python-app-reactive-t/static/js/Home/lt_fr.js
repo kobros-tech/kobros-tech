@@ -1,6 +1,7 @@
 
 
 export const FR_Translations = {
+    // Static Translations
     'Need help? Contact us via email': "Besoin d'aide ? Contactez-nous par email",
     '37 Al-Mosatahat Street | Port-Said': "37 rue Al-Mosatahat | Port-Saïd",
     'Home': "Accueil",
@@ -95,4 +96,7 @@ export const FR_Translations = {
     'Subscribe to our Newsletter': "Inscrivez-vous à notre newsletter",
     '© 2024 kobros-tech. All rights reserved. Design by': "© 2024 kobros-tech. Tous droits réservés. Conception par",
     'Go to top': "Haut de page",
+
+    // Dynamic Translations
+    'Integration between Technologies': "Je suis Je suis",
 }
