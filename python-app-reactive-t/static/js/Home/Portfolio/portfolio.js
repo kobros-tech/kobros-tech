@@ -162,13 +162,17 @@ export class Portfolio extends Component {
     
     setup() {
         this.all_categs = true;
-        // this.store = useStore();
 
         onWillStart(async () => {
+
+            // Translate categories 
             this.categories.map(async (c) => {
-                console.log(c.description);
                 c.description = await t(c.description);
-                console.log(c.description);
+            });
+
+            // Translate image titles 
+            this.images.map(async (i) => {
+                i.description = await t(i.description);
             });
         });
 
