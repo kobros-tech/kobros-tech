@@ -17,14 +17,14 @@ export class Team extends Component {
                     <div class="row team-row mt-5">
 
                         <!-- team member -->
-                        <div class="col-lg-4 col-md-6 team-wrap">
+                        <div class="col-lg-4 col-md-2 team-wrap">
                             <div class="team-member text-center">
                             </div>
                         </div>
                         <!-- end team member -->
                     
                         <!-- team member -->
-                        <div class="col-lg-4 col-md-6 team-wrap mt-sm-0 mt-5">
+                        <div class="col-lg-4 col-md-8 team-wrap mt-sm-0 mt-5">
                             <div class="team-member text-center">
                                 <div class="team-img">
                                     <img src="static/images/team0.jpg" alt=""/>
@@ -59,7 +59,7 @@ export class Team extends Component {
                         </div><!-- end team member -->
                     
                         <!-- team member -->
-                        <div class="col-lg-4 col-md-6 team-wrap mt-md-0 mt-5">
+                        <div class="col-lg-4 col-md-2 team-wrap mt-md-0 mt-5">
                             <div class="team-member last text-center">
                             </div>
                         </div><!-- end team member -->

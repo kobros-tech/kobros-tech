@@ -1,5 +1,7 @@
-const { Component, xml, useState, markup } = owl;
+const { Component, xml, onWillStart, } = owl;
 import { useStore } from "../store.js";
+import { t } from "../main.js";
+import { Section2 } from "./sections.js";
 
 class Section extends Component {
     static template = xml/* xml */ `
@@ -8,6 +10,7 @@ class Section extends Component {
             <div class="row content12 align-items-center">
                 <div class="col-lg-6 column">
                     <t t-slot="section_description"/>
+                    
                 </div>
                 <div class="col-lg-6 column">
                     <t t-slot="section_image"/>
@@ -15,6 +18,10 @@ class Section extends Component {
             </div>
         </section><!-- end of section -->
     `;
+
+    static components = {
+        Section2,
+    }
 }
 
 export class Content7 extends Component {
@@ -37,6 +44,7 @@ export class Content7 extends Component {
                         <t t-foreach="sections" t-as="section" t-key="section.id">
                             <Section data_obj="section" t-if="section.checked === true">
                                 <t t-set-slot="section_description">
+                                    <!-- <t t-out="section.content"/> -->
                                     <t t-out="section.content"/>
                                 </t>
                                 <t t-set-slot="section_image">
@@ -55,11 +63,19 @@ export class Content7 extends Component {
     
     static components = {
         Section,
+        Section2,
     }
 
     setup() {
         this.store = useStore();
         this.sections = this.store.storeSections;
+
+        onWillStart(async () => {
+            // Translate sections 
+            this.sections.map(async (s) => {
+                s.content = await t(s.content);
+            });
+        });
     }
 
     clickedInput(ev) {

@@ -1,9 +1,8 @@
-const { mount, App, useState, reactive } = owl;
+const { mount, App } = owl;
 import { Root } from "./home.js";
 import { createStore } from "./store.js";
 import { getLang } from "../Translation/server_calls.js";
 import { FR_Translations } from "./lt_fr.js";
-import { useStore } from "../Translation/server_calls.js";
 
 // -------------------------------------------------------------------------
 // Setup

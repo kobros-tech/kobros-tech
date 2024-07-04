@@ -3,6 +3,11 @@ import { Sections } from "./Content7/sections.js";
 
 
 class Store {
+    updateLang(newLang) {
+        this.lang = newLang;
+        document.documentElement.lang = this.lang;
+    }
+
     storeSections = Sections.slice(0);
 
     checkInput(id) {

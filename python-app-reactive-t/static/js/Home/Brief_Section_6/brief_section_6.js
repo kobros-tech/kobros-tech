@@ -17,7 +17,7 @@ export class BriefSection6 extends Component {
                             </h3>
                         </div>
                         <div class="content-gd col-lg-4">
-                            <p style="font-size: 20px">We are an ampitious entity which seeks to provide customers with the highest quality and the most recent services.</p>
+                            <p style="font-size: 20px">We are an ambitious entity which seeks to provide customers with the highest quality and the most recent services.</p>
                             <p style="font-size: 20px">
                                 <span>We can build light single page websites &amp; applications that are the most advanced to minimize loading and to give the customer interactive experience. </span>
                                 <span>Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.</span>
@@ -25,7 +25,7 @@ export class BriefSection6 extends Component {
                         </div>
                         <div class="content-gd col-lg-4">
                             <p style="font-size: 20px">We are also specialized in managing and administrating VPS Linux servers on the cloud or in the client side.</p>
-                            <p style="font-size: 20px">We focus mainly on ERP customers who need most of our services, and especiall who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.</p>
+                            <p style="font-size: 20px">We focus mainly on ERP customers who need most of our services, and especially who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.</p>
                         </div>		 
                     </div><!-- end of row -->
 

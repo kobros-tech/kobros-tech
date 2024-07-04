@@ -1,4 +1,4 @@
-const { Component, xml, useState, onWillStart, onWillPatch } = owl;
+const { Component, xml, useState, onWillStart } = owl;
 import { DialogModal } from "../../DialogModal/dialog_modal.js";
 import { t } from "../main.js";
 
@@ -176,7 +176,6 @@ export class Portfolio extends Component {
             });
         });
 
-        // onWillPatch();
     }
 
     filterSingleCat(ev) {

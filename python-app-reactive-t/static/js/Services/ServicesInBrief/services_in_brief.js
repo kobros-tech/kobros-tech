@@ -19,17 +19,17 @@ export class ServicesInBrief extends Component {
                             <!-- row -->
                             <div class="row sub-hny-grids mt-lg-5 mt-4">
 							    <div class="col-md-6 subhny-gd mt-md-0 mt-4">
-								    <h5>Customization &amp; Development.</h5>
-								    <p>We focus mainly on ERP customers who need most of our services, and especiall who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.</p>
+								    <h5>Customization &amp; Development</h5>
+								    <p>We focus mainly on ERP customers who need most of our services, and especially who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.</p>
 							    </div>
 							    <div class="col-md-6 subhny-gd mt-md-0 mt-4">
-								    <h5>Systems Administration &amp; Bug Fixing.</h5>
+								    <h5>Systems Administration &amp; Bug Fixing</h5>
 								    <p>We can solve any bugs with your system including:</p>
-									<p>🔸 frontend issues</p>
-									<p>🔸 backend issues</p>
-									<p>🔸 operating system issues</p>
-									<p>🔸 cybersecurity issues</p>
-									<p>🔸 loading time issues</p>
+									<p><span>🔸 </span>frontend issues</p>
+									<p><span>🔸 </span>backend issues</p>
+									<p><span>🔸 </span>operating system issues</p>
+									<p><span>🔸 </span>cybersecurity issues</p>
+									<p><span>🔸 </span>loading time issues</p>
 							    </div>
 						    </div><!-- end of row -->
 
