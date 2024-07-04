@@ -8,3 +8,121 @@
     transform: translateX(-25px);
     min-width: 1rem;
 }
+
+.w3l-content-w-photo-6 .specification p {
+    font-size: 20px;
+    line-height: 28px;
+    padding-right: 30px;
+}
+
+@media (max-width: 1390px) {
+    .w3l-content-w-photo-6 .specification p {
+        font-size: 18px;
+        padding-right: 0px;
+    }
+}
+
+.w3l-content-6 .content-info-in p {
+    line-height: 25px;
+    font-size: 22px;
+}
+
+.w3l-specification-6 .specification p {
+    font-size: 20px;
+    line-height: 28px;
+    padding-right: 30px;
+}
+
+.w3l-footer-22-main .sub-columns p {
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 24px;
+    color: #8f9eab;
+}
+
+.w3l-wecome-content-6 .ab-content-6-mian p {
+    line-height: 25px;
+    font-size: 20px;
+}
+
+body p {
+    line-height: 1.5;
+    font-size: 20px;
+    color: #6b778d;
+}
+
+.w3l-specification-6 .calltoaction-text-info a {
+    color: #6b778d;
+    font-size: 20px;
+    display: block;
+    margin-bottom: 16px;
+    list-style-type: none;
+}
+
+.w3l-content-12-main .content-12 .content-para {
+    font-size: 20px;
+    font-weight: normal;
+    font-style: normal;
+    margin-top: 10px;
+}
+
+.w3l-content-5 .content-info-in p {
+    line-height: 25px;
+    font-size: 20px;
+    color: #fff;
+    opacity: 0.9;
+}
+
+.w3l-team-main .team-member p {
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.w3l-footer-22-main .sub-two-right ul li a {
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 24px;
+    color: #8f9eab;
+    margin: 0 0 10px 0;
+    display: block;
+}
+
+.w3l-services-sec-6 .services-second-part p {
+    font-size: 20px;
+    line-height: 26px;
+    padding: 0 0em;
+    margin: 0;
+    color: #7f91a2;
+}
+
+.features-4 .features4-grid p {
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    line-height: 25px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.w3l-footer-22-main .sub-one-left h6, .w3l-footer-22-main .sub-two-right h6 {
+    color: #fff;
+    font-size: 22px;
+    /* line-height: 22px; */
+    text-transform: capitalize;
+    margin-top: 22px;
+    border-bottom: 0px solid #2e3740;
+    padding-bottom: 22px;
+    font-weight: 700;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    text-align: left;
+}

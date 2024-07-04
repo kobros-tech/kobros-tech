@@ -16,7 +16,7 @@ export class Translation extends Component {
             <div class="dropdown-menu dropdown-menu-sm-left" aria-labelledby="dropdownMenuLink">
                 <a class="dropdown-item" type="button" data-lang="en" t-on-click="setLang">En</a>
                 <a class=" dropdown-item" type="button" data-lang="fr" t-on-click="setLang">Fr</a>
-                <a class=" dropdown-item" type="button" data-lang="ar" t-on-click="setLang">Ar</a>
+                <!-- <a class=" dropdown-item" type="button" data-lang="ar" t-on-click="setLang">Ar</a> -->
             </div>
         </div>    
     `

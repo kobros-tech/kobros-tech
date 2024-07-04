@@ -1,7 +1,7 @@
 const { Component, xml, onWillStart, } = owl;
 import { useStore } from "../store.js";
 import { t } from "../main.js";
-import { Section2 } from "./sections.js";
+import { Section1, Section2, Section3, Section4 } from "./sections.js";
 
 class Section extends Component {
     static template = xml/* xml */ `
@@ -19,9 +19,6 @@ class Section extends Component {
         </section><!-- end of section -->
     `;
 
-    static components = {
-        Section2,
-    }
 }
 
 export class Content7 extends Component {
@@ -44,8 +41,18 @@ export class Content7 extends Component {
                         <t t-foreach="sections" t-as="section" t-key="section.id">
                             <Section data_obj="section" t-if="section.checked === true">
                                 <t t-set-slot="section_description">
-                                    <!-- <t t-out="section.content"/> -->
-                                    <t t-out="section.content"/>
+                                    <t t-if="section.id === 1">
+                                        <Section1/>
+                                    </t>
+                                    <t t-if="section.id === 2">
+                                        <Section2/>
+                                    </t>
+                                    <t t-if="section.id === 3">
+                                        <Section3/>
+                                    </t>
+                                    <t t-if="section.id === 4">
+                                        <Section4/>
+                                    </t>
                                 </t>
                                 <t t-set-slot="section_image">
                                     <img t-att-src="section.img_src" class="img-fluid" alt=""/>
@@ -63,7 +70,10 @@ export class Content7 extends Component {
     
     static components = {
         Section,
+        Section1,
         Section2,
+        Section3,
+        Section4,
     }
 
     setup() {
@@ -71,11 +81,12 @@ export class Content7 extends Component {
         this.sections = this.store.storeSections;
 
         onWillStart(async () => {
-            // Translate sections 
+            // Translate categories 
             this.sections.map(async (s) => {
-                s.content = await t(s.content);
+                s.title = await t(s.title);
             });
         });
+
     }
 
     clickedInput(ev) {

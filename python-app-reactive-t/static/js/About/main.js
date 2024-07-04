@@ -13,7 +13,7 @@ export async function t(str) {
     const sessionLang = await getLang();
 
     if (sessionLang === 'fr') {
-        console.log("translating", str);
+        // console.log("translating", str);
         return FR_Translations[str] || str;
     }
     else {
@@ -32,8 +32,8 @@ async function setup() {
 
     if (sessionLang === 'fr') {
             translateFn = (str) => {
-                console.log("Translating:");
-                console.log(str);
+                // console.log("Translating:");
+                // console.log(str);
 
                 return FR_Translations[str] || str;
             };

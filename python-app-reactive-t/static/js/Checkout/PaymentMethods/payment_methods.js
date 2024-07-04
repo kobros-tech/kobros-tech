@@ -59,9 +59,9 @@ export class PaymentMethods extends Component {
                                         <t t-set-slot="dialog_body">
                                             <div>
                                                 <h4>Banking Circle S.A.</h4>
-                                                <h5><strong>BIC: </strong>BCIRLULL</h5>
-                                                <h5><strong>IBAN: </strong>LU444080000097803951</h5>
-                                                <h5><strong>Beneficiary name: </strong>Mohamed Alkobrosli</h5>
+                                                <h5><strong>BIC:</strong><span class="ml-1">BCIRLULL</span></h5>
+                                                <h5><strong>IBAN:</strong><span class="ml-1">LU444080000097803951</span></h5>
+                                                <h5><strong>Beneficiary name:</strong><span class="ml-1">Mohamed Alkobrosli</span></h5>
                                             </div>
                                         </t>
                                     </DialogModal>
@@ -87,9 +87,9 @@ export class PaymentMethods extends Component {
                                         <t t-set-slot="dialog_body">
                                             <div>
                                                 <h4>First Century Bank</h4>
-                                                <h5><strong>Routing (ABA): </strong>061120084</h5>
-                                                <h5><strong>Account number: </strong>4030000015411</h5>
-                                                <h5><strong>Beneficiary name: </strong>Mohamed Alkobrosli</h5>
+                                                <h5><strong>Routing (ABA):</strong><span class="ml-1">061120084</span></h5>
+                                                <h5><strong>Account number:</strong><span class="ml-1">4030000015411</span></h5>
+                                                <h5><strong>Beneficiary name:</strong><span class="ml-1">Mohamed Alkobrosli</span></h5>
                                             </div>
                                         </t>
                                     </DialogModal>
@@ -115,9 +115,9 @@ export class PaymentMethods extends Component {
                                         <t t-set-slot="dialog_body">
                                             <div>
                                                 <h4>Barclays</h4>
-                                                <h5><strong>Sort code: </strong>231486</h5>
-                                                <h5><strong>Account number: </strong>14745159</h5>
-                                                <h5><strong>Beneficiary name: </strong>Mohamed Alkobrosli</h5>
+                                                <h5><strong>Sort code: </strong>231486</h5><span class="ml-1"></span>
+                                                <h5><strong>Account number: </strong>14745159</h5><span class="ml-1"></span>
+                                                <h5><strong>Beneficiary name: </strong>Mohamed Alkobrosli</h5><span class="ml-1"></span>
                                             </div>
                                         </t>
                                     </DialogModal>

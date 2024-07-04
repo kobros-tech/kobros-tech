@@ -17,15 +17,15 @@ export class BriefSection6 extends Component {
                             </h3>
                         </div>
                         <div class="content-gd col-lg-4">
-                            <p style="font-size: 20px">We are an ambitious entity which seeks to provide customers with the highest quality and the most recent services.</p>
-                            <p style="font-size: 20px">
+                            <p>We are an ambitious entity which seeks to provide customers with the highest quality and the most recent services.</p>
+                            <p>
                                 <span>We can build light single page websites &amp; applications that are the most advanced to minimize loading and to give the customer interactive experience. </span>
                                 <span>Common frameworks for user interface reactivity are: Vue.js, React, and the most recent &amp; powerful &amp; light &amp; superfast framework that we use is: OWL.</span>
                             </p>  
                         </div>
                         <div class="content-gd col-lg-4">
-                            <p style="font-size: 20px">We are also specialized in managing and administrating VPS Linux servers on the cloud or in the client side.</p>
-                            <p style="font-size: 20px">We focus mainly on ERP customers who need most of our services, and especially who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.</p>
+                            <p>We are also specialized in managing and administrating VPS Linux servers on the cloud or in the client side.</p>
+                            <p>We focus mainly on ERP customers who need most of our services, and especially who are using Odoo ERP, as we can build custom modules, implement, and install Odoo app ERP on the cloud.</p>
                         </div>		 
                     </div><!-- end of row -->
 
@@ -44,10 +44,10 @@ export class BriefSection6 extends Component {
                             <div class="content-info-in row">
                                 <div class="row">
                                     <div class="content-gd col-1">
-                                        <p class="content-para" style="font-size: 24px">✅</p>
+                                        <p class="content-para">✅</p>
                                     </div>
                                     <div class="content-gd col-11">
-                                        <p class="content-para" style="font-size: 24px">
+                                        <p class="content-para">
                                             installing the system on <strong>virtual environment</strong> which is best practice to run multiple projects in the same time.
                                         </p>  
                                     </div>
@@ -55,10 +55,10 @@ export class BriefSection6 extends Component {
 
                                 <div class="row">
                                     <div class="content-gd col-1">
-                                        <p class="content-para" style="font-size: 24px">✅</p>
+                                        <p class="content-para">✅</p>
                                     </div>
                                     <div class="content-gd col-11">
-                                        <p class="content-para" style="font-size: 24px">
+                                        <p class="content-para">
                                             <strong>Protect the database</strong> from any outside attacks, we can enable only a specific IP to access the database.
                                         </p>
                                     </div>
@@ -66,10 +66,10 @@ export class BriefSection6 extends Component {
 
                                 <div class="row">
                                     <div class="content-gd col-1">
-                                        <p class="content-para" style="font-size: 24px">✅</p>
+                                        <p class="content-para">✅</p>
                                     </div>
                                     <div class="content-gd col-11">
-                                        <p class="content-para" style="font-size: 24px">
+                                        <p class="content-para">
                                             <strong>maximize the speed</strong> of Odoo server on the cloud by 10 times faster, and serve up to 18 users on the same time per CPU Core.
                                         </p>
                                     </div>
@@ -77,10 +77,10 @@ export class BriefSection6 extends Component {
 
                                 <div class="row">
                                     <div class="content-gd col-1">
-                                        <p class="content-para" style="font-size: 24px">✅</p>
+                                        <p class="content-para">✅</p>
                                     </div>
                                     <div class="content-gd col-11">
-                                        <p class="content-para" style="font-size: 24px">
+                                        <p class="content-para">
                                             install and enable NGINX web server which is a <strong>firewall</strong> to protect the server gates, and also is a <strong>proxy server</strong> which enables you to integrate the website with many servers, and also it has caching functionality which <strong>saves time in load</strong> on the client side and helps in incrasing browsing speed.
                                         </p>
                                     </div>
@@ -88,10 +88,10 @@ export class BriefSection6 extends Component {
 
                                 <div class="row">
                                     <div class="content-gd col-1">
-                                        <p class="content-para" style="font-size: 24px">✅</p>
+                                        <p class="content-para">✅</p>
                                     </div>
                                     <div class="content-gd col-11">
-                                        <p class="content-para" style="font-size: 24px">
+                                        <p class="content-para">
                                             add a custom domain to the Odoo web app, and <strong>enable the SSL certificate</strong> which can be renewed every 3 months
                                         </p>
                                     </div>
@@ -99,10 +99,10 @@ export class BriefSection6 extends Component {
                                  
                                 <div class="row">
                                     <div class="content-gd col-1">
-                                        <p class="content-para" style="font-size: 24px">✅</p>
+                                        <p class="content-para">✅</p>
                                     </div>
                                     <div class="content-gd col-11">
-                                        <p class="content-para" style="font-size: 24px">
+                                        <p class="content-para">
                                         <strong>create staging environment</strong> which is a perfect copy of the actual system, this is the best practice to protect the database from damage at the time of trying new modules, installing updates and upgrades, and also trying some implementation without interfering with the production system. 
                                         </p>
                                     </div>

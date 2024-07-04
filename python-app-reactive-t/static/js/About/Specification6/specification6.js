@@ -20,30 +20,30 @@ export class Specification6 extends Component {
                         <!-- col -->
                         <div class="counter-6-inf-right counter-6-inf-right2 col-lg-6">
                             <h3 class="hny-title">ERP System Design &amp; Development</h3>
-                            <p class="pr-lg-5" style="font-size: 20px">
+                            <p class="pr-lg-5">
                                 Install your Odoo ERP system on the cloud for both versions: 
                             </p>
-                            <p class="pr-lg-5" style="font-size: 18px">
+                            <p class="pr-lg-5 p-very-small">
                                 <div class="row">
                                     <div class="col-lg-6 column">🔷 Community</div>
                                     <div class="col-lg-6 column">🔶 Enterprise</div>
                                 </div>
                             </p>
     
-                            <p class="pr-lg-5" style="font-size: 20px">
+                            <p class="pr-lg-5">
                                 Create two virtual environments for your business app: 
                             </p>
-                            <p class="pr-lg-5" style="font-size: 18px">
+                            <p class="pr-lg-5 p-very-small">
                                 <div class="row">
                                     <div class="col-lg-6 column">🧚 a real one for production</div>
                                     <div class="col-lg-6 column">🧞 a copy staging one for testing</div>
                                 </div>
                             </p>
 
-                            <p class="pr-lg-5" style="font-size: 20px">
+                            <p class="pr-lg-5">
                                 In addition, because our team members contribute to Odoo Community development, we can handle challenges that your ERP system face and we can solve any bugs with your system including: 
                             </p>
-                            <p class="pr-lg-5" style="font-size: 18px">
+                            <p class="pr-lg-5 p-very-small">
                                 <div class="row">
                                     <div class="col-lg-6 column">
                                         <span>🚧 frontend issues</span><br/>

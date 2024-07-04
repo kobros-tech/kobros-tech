@@ -31,8 +31,8 @@ async function setup() {
 
     if (sessionLang === 'fr') {
             translateFn = (str) => {
-                console.log("Translating:");
-                console.log(str);
+                // console.log("Translating:");
+                // console.log(str);
 
                 return FR_Translations[str] || str;
             };

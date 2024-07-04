@@ -43,7 +43,7 @@ export class Specification7 extends Component {
                                     </div>
                                     <div class="specification-info">	
                                         <h6><a href="#">Firewall &amp; Cybersecurity</a></h6>
-                                        <p>Protect your cloud server and your web apps from cyber attacks, by setting up a powerful webserver with efficient configuration, and also encrypt your connction with the clients via SSL certificates.</p>
+                                        <p class="content-details">Protect your cloud server and your web apps from cyber attacks, by setting up a powerful webserver with efficient configuration, and also encrypt your connction with the clients via SSL certificates.</p>
                                     </div>
                                 </div><!-- end of col -->
 
