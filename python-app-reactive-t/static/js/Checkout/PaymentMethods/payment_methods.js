@@ -44,13 +44,13 @@ export class PaymentMethods extends Component {
                         </div><!-- end of col -->
 
                         <!-- col -->
-                        <div class="contact-gridhny col-lg-4 my-lg-0 my-4">
+                        <div class="contact-gridhny col-lg-12 my-lg-2 my-2">
                             <div class="con-gridhny-inf">
                                 <div class="specification-icon">
                                     <h6>Bank Transfer in Europe <span class="fa fa-bank"></span></h6>
                                 </div>
                                 <div class="specification-info">
-                                    <p>If you have a bank account in Europe click on this button</p>
+                                    <p>If you have a bank account in European Union click on this button</p>
                                     
                                     <DialogModal data_obj="bank_EU">
                                         <t t-set-slot="dialog_header">
@@ -72,13 +72,13 @@ export class PaymentMethods extends Component {
                         </div><!-- end of col -->
 
                         <!-- col -->
-                        <div class="contact-gridhny col-lg-4 my-lg-0 my-4">
+                        <div class="contact-gridhny col-lg-12 my-lg-2 my-2">
                             <div class="con-gridhny-inf">
                                 <div class="specification-icon">
                                     <h6>Bank Transfer in USA <span class="fa fa-bank"></span></h6>
                                 </div>
                                 <div class="specification-info">
-                                    <p>If you have a bank account in USA click on this button</p>
+                                    <p>If you have a bank account in United States click on this button</p>
                                     
                                     <DialogModal data_obj="bank_USA">
                                         <t t-set-slot="dialog_header">
@@ -100,7 +100,7 @@ export class PaymentMethods extends Component {
                         </div><!-- end of col -->
 
                         <!-- col -->
-                        <div class="contact-gridhny col-lg-4 my-lg-0 my-4">
+                        <div class="contact-gridhny col-lg-12 my-lg-2 my-2">
                             <div class="con-gridhny-inf">
                                 <div class="specification-icon">
                                     <h6>Bank Transfer in UK <span class="fa fa-bank"></span></h6>
@@ -115,9 +115,9 @@ export class PaymentMethods extends Component {
                                         <t t-set-slot="dialog_body">
                                             <div>
                                                 <h4>Barclays</h4>
-                                                <h5><strong>Sort code: </strong>231486</h5><span class="ml-1"></span>
-                                                <h5><strong>Account number: </strong>14745159</h5><span class="ml-1"></span>
-                                                <h5><strong>Beneficiary name: </strong>Mohamed Alkobrosli</h5><span class="ml-1"></span>
+                                                <h5><strong>Sort code:</strong><span class="ml-1">231486</span></h5>
+                                                <h5><strong>Account number:</strong><span class="ml-1">14745159</span></h5>
+                                                <h5><strong>Beneficiary name:</strong><span class="ml-1">Mohamed Alkobrosli</span></h5>
                                             </div>
                                         </t>
                                     </DialogModal>
