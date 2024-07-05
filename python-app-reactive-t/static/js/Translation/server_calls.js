@@ -6,20 +6,30 @@ export function useStore() {
 }
 
 export async function getLang() {
-    const response = await fetch("/get/lang");
-    const data = await response.json();
-    if (!data.lang) {
-        throw new Error("Error while fetching session language");
+    try {
+        const response = await fetch("/get/lang");
+        const data = await response.json();
+        if (!data.lang) {
+            throw new Error("Error while fetching session language");
+        }
+        return data.lang;
     }
-    return data.lang;
+    catch (error) {
+        console.error('An error occurred:', error);
+    }
 }
 
 export async function setLang(lang) {
-    const response = await fetch("/set/lang/" + lang);
-    const data = await response.json();
-    if (!data.lang) {
-        throw new Error("Error while fetching session language");
+    try {
+        const response = await fetch("/set/lang/" + lang);
+        const data = await response.json();
+        if (!data.lang) {
+            throw new Error("Error while fetching session language");
+        }
+        return data.lang;
+    }
+    catch (error) {
+        console.error('An error occurred:', error);
     }
     
-    return data.lang;
 }

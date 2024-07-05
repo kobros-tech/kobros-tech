@@ -27,6 +27,8 @@ export async function t(str) {
 async function setup() {
 
     const sessionLang = await getLang();
+    env.store.updateLang(sessionLang);
+    
     let translateFn = {};
 
     if (sessionLang === 'fr') {

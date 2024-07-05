@@ -77,9 +77,9 @@ def service_worker():
     )
 
     return response
+        
 
-
-@app.route("/set/lang", defaults={'lang': 'en'})
+@app.route("/set/lang", )
 @app.route("/set/lang/<lang>")
 def set_language(lang):
     allowed_langs = ['en', 'fr', 'ar']
@@ -90,8 +90,10 @@ def set_language(lang):
     if lang in allowed_langs:
         session['lang'] = lang
         data['lang'] = session['lang']
-
-        
+    else:
+        session['lang'] = 'en'
+        data['lang'] = session['lang']
+    
     body = json.dumps(data)
     response = make_response(body, [
         ('Content-Type', 'application/json'),
@@ -102,16 +104,14 @@ def set_language(lang):
 
 @app.route("/get/lang")
 def get_language():
-    print("Session:", session)
-
     data = {}
 
     try:
         data['lang'] = session['lang']
     except KeyError:
-        data['lang'] = "en"
-
-    # print("Show language:", data['lang'])
+        # data['lang'] = "en"
+        session['lang'] = 'en'
+        data['lang'] = session['lang']
 
     body = json.dumps(data)
     response = make_response(body, [

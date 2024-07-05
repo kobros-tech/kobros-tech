@@ -14,8 +14,8 @@ export class Translation extends Component {
             </a>
 
             <div class="dropdown-menu dropdown-menu-sm-left" aria-labelledby="dropdownMenuLink">
-                <a class="dropdown-item" type="button" data-lang="en" t-on-click="setLang">En</a>
-                <a class=" dropdown-item" type="button" data-lang="fr" t-on-click="setLang">Fr</a>
+                <a class="dropdown-item" type="button" data-lang="en" t-on-click="(ev) => this.setLang(ev)">En</a>
+                <a class=" dropdown-item" type="button" data-lang="fr" t-on-click="(ev) => this.setLang(ev)">Fr</a>
                 <!-- <a class=" dropdown-item" type="button" data-lang="ar" t-on-click="setLang">Ar</a> -->
             </div>
         </div>    
@@ -24,18 +24,21 @@ export class Translation extends Component {
     setup() {
         this.store = useStore();
 
-        onWillStart(async ()=> {
-            const sessionLang = await getLang();
-            this.store.updateLang(sessionLang);
-        });
+        // onWillStart(async ()=> {
+        //     const sessionLang = await getLang();
 
-        onWillPatch(() => {
-            console.log("Language is updated:", this.store.lang);
-        });
+        //     console.log("sessionLang from translate:", sessionLang);
+
+        //     this.store.updateLang(sessionLang);
+        // });
+
+        // onWillPatch(() => {
+        //     console.log("Language is updated:", this.store.lang);
+        // });
         
     }
 
-    async setLang(ev) {
+    async setLang(ev) {        
         const newLang = ev.target.dataset.lang;
         const newSessionLang = await setLang(newLang);
         this.store.updateLang(newSessionLang);

@@ -28,6 +28,8 @@ const env = {
 async function setup() {
 
     const sessionLang = await getLang();
+    env.store.updateLang(sessionLang);
+    
     let translateFn = {};
 
     if (sessionLang === 'fr') {

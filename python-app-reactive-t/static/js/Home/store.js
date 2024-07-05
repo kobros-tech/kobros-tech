@@ -2,7 +2,7 @@ const { useState, reactive } = owl;
 
 
 class Store {
-    updateLang(newLang) {
+    updateLang(newLang) {        
         this.lang = newLang;
         document.documentElement.lang = this.lang;
     }
