@@ -111,7 +111,7 @@ def get_language():
     except KeyError:
         data['lang'] = "en"
 
-    print("Show language:", data['lang'])
+    # print("Show language:", data['lang'])
 
     body = json.dumps(data)
     response = make_response(body, [
