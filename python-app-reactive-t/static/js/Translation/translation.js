@@ -4,14 +4,14 @@ import { useStore, getLang, setLang } from "./server_calls.js";
 
 export class Translation extends Component {
     static template = xml/* xml */ `
-        <div class="btn-group dropleft">
-            <a class="btn btn-sm btn-secondary btn-outline-secondary dropdown-toggle btn-hd" 
+        <div class="btn-group dropdown">
+            <button class="btn btn-sm btn-secondary btn-outline-secondary dropdown-toggle btn-hd" 
                 role="button" id="dropdownMenuLink" 
                 data-toggle="dropdown" aria-haspopup="true" 
                 aria-expanded="false">
                 <span class="fa fa-language"></span>
                 <span class="text-capitalize" t-esc="store.lang"></span>
-            </a>
+            </button>
 
             <div class="dropdown-menu dropdown-menu-sm-left" aria-labelledby="dropdownMenuLink">
                 <a class="dropdown-item" type="button" data-lang="en" t-on-click="(ev) => this.setLang(ev)">En</a>

@@ -24,7 +24,7 @@
 
 .w3l-content-6 .content-info-in p {
     line-height: 25px;
-    font-size: 22px;
+    font-size: 20px;
 }
 
 .w3l-specification-6 .specification p {
@@ -49,7 +49,7 @@
 body p {
     line-height: 1.5;
     font-size: 20px;
-    color: #6b778d;
+    color: #000;
 }
 
 .w3l-specification-6 .calltoaction-text-info a {
@@ -125,4 +125,14 @@ body {
     line-height: 1.5;
     color: #212529;
     text-align: left;
+}
+
+a:not([href]) {
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-outline-secondary {
+    color: #ff6768;
+    border-color: #6c757d;
 }

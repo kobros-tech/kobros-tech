@@ -7,8 +7,12 @@ export class TopHeaderContent extends Component {
             <div class="hny-top-menu">
                 <div class="top-hd">
                     <div class="container-fluid">
+                        
+                        <!-- row -->
                         <div class="row">
+                            <!-- column -->
                             <div class="social-top col-lg-6">
+                                <Translation/><span class="ml-2"></span>
                                 <li><a href="https://www.facebook.com/people/kobros-tech/61561209673066/"><span class="fa fa-facebook"></span></a></li>
                                 <li>
                                     <a href="https://www.linkedin.com/company/kobros-tech/">
@@ -23,22 +27,26 @@ export class TopHeaderContent extends Component {
                                 
                                 <li><a href="https://youtube.com/@kobros-tech/"><span class="fa fa-youtube-play"></span></a> </li>
                                 <li><a href="https://wa.me/254704836522"><span class="fa fa-whatsapp"></span></a> </li>
-                            </div>
+                            </div><!-- end of column -->
+
+                            <!-- column -->
                             <div class="accounts col-lg-6">
-                                <li class="top_li"><span class="fa fa-mobile"></span><a href="tel:+254 704836522">+254
-                                    704836522</a>
+                                <li class="top_li"><span class="fa fa-mobile"></span>
+                                    <a href="tel:+254 704836522">+254 704836522</a>
                                 </li>
 
-                                <li class="top_li"><span class="fa fa-envelope-o"></span><a href="mailto:info@kobros-tech.com">Need help? Contact us via email</a>
+                                <li class="top_li"><span class="fa fa-envelope-o">
+                                    </span><a href="mailto:info@kobros-tech.com">Need help? Contact us via email</a>
                                 </li>
 
                                 <li class="top_li1"><span class="fa fa-map-marker"></span> 37 Al-Mosatahat Street | Port-Said </li>
+                            </div><!-- end of column -->
 
-                                <li class="top_li1">
-                                    <Translation/>
-                                </li>
-                            </div>
-                        </div>
+                            <!-- <div class="accounts col-lg-2">
+                                
+                            </div> -->
+                        </div><!-- end of row -->
+
                     </div>
                 </div>
                 <!--/nav-->
