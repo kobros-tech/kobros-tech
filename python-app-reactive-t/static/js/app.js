@@ -193,11 +193,22 @@ function onGooglePayLoaded() {
  */
 function addGooglePayButton() {
   const paymentsClient = getGooglePaymentsClient();
+
+  let doc_lang = document.documentElement.lang;
+  const Langs = ["en", "fr"];
+  let Lang = "en";
+  if (doc_lang) {
+    if (Langs.includes(doc_lang)) {
+      Lang = doc_lang;
+    }
+  }
+
   const button =
       paymentsClient.createButton({
         onClick: onGooglePaymentButtonClicked,
         buttonType: "checkout",
         buttonSizeMode: "fill",
+        buttonLocale: Lang,
         allowedPaymentMethods: [baseCardPaymentMethod]
       });
   document.getElementById('container').appendChild(button);

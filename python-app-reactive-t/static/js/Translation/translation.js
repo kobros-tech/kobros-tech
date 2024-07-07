@@ -10,7 +10,7 @@ export class Translation extends Component {
                 data-toggle="dropdown" aria-haspopup="true" 
                 aria-expanded="false">
                 <span class="fa fa-language"></span>
-                <span class="text-capitalize" t-esc="store.lang"></span>
+                <span class="text-capitalize ml-1" t-esc="store.lang"></span>
             </button>
 
             <div class="dropdown-menu dropdown-menu-sm-left" aria-labelledby="dropdownMenuLink">

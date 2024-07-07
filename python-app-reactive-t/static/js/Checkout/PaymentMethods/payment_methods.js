@@ -1,6 +1,6 @@
 const { Component, xml, onWillStart, onMounted } = owl;
 import { DialogModal } from "../../DialogModal/dialog_modal.js";
-// import { onGooglePayLoaded } from "../../app.js";
+import { loadJS } from "../../loadJS.js";
 
 export class PaymentMethods extends Component {
     static template = xml/* xml */ `
@@ -132,9 +132,6 @@ export class PaymentMethods extends Component {
                         <div class="contact-gridhny col-lg-12 py-2">
                             <div id="container"></div>
                         </div>
-
-                        <!-- <script src="static/js/app.js"></script> -->
-                        <!-- <script async="" src="https://pay.google.com/gp/p/js/pay.js" onload="onGooglePayLoaded()"></script> -->
                         <!-- kobros -->
 
 				    </div><!-- end of row -->
@@ -144,11 +141,11 @@ export class PaymentMethods extends Component {
 		    </div>
 	    </section>
 
-        <script src="static/js/app.js"></script>
-
-        <script async=""
+        <!-- <script async=""
         src="https://pay.google.com/gp/p/js/pay.js"
-        onload="onGooglePayLoaded()"></script>
+        onload="onGooglePayLoaded()"></script> -->
+
+        <!-- <script src="static/js/app.js"></script> -->
     `
 
     static components = {
@@ -178,6 +175,26 @@ export class PaymentMethods extends Component {
     ]
 
     setup() {
+        onMounted(() => {
+
+            // Define files URLs
+            const googlePayURL = 'https://pay.google.com/gp/p/js/pay.js';
+            const googlePayApp = 'static/js/app.js';
+
+            // Load Google module first
+            loadJS(`${googlePayURL}`);
+
+            // Once module is loaded, load our payment app
+            document.querySelector(`script[src="${googlePayURL}"]`).addEventListener("load", () => {
+                loadJS(`${googlePayApp}`);
+
+                // Once payment app is loaded call onGooglePayLoaded function
+                document.querySelector(`script[src="${googlePayApp}"]`).addEventListener("load", () => {
+                    onGooglePayLoaded();
+                });
+            });
+
+        });
     }
 }
 
