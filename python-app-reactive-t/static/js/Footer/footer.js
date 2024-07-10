@@ -13,22 +13,8 @@ function scrollFunction() {
 export class Footer extends Component {
 
     static template = xml/* xml */ `
-        <section class="w3l-footer-22-main">
 
-            <!-- toast -->
-            <div aria-live="polite" aria-atomic="true" style="position: relative; min-height: 400px;">
-                <div class="toast" data-autohide="true" data-delay="1000" style="position: absolute; top: 0; right: 0;">
-                    <div class="toast-header">
-                    <strong class="mr-auto">Success</strong>
-                    <button type="button" class="ml-2 mb-1 close" data-dismiss="toast" aria-label="Close">
-                        <span aria-hidden="true">&#215;</span>
-                    </button>
-                    </div>
-                    <div class="toast-body">
-                        <p><t t-out="this.toast.content"/></p>
-                    </div>
-                </div>
-            </div><!-- end of toast -->
+        <section class="w3l-footer-22-main">
             
             <!-- footer-22 -->
             <div class="footer-hny py-5">
@@ -70,6 +56,17 @@ export class Footer extends Component {
                         <div class="sub-one-left col-lg-4 col-md-6 mt-lg-0 mt-md-5">
                             <h6>Subscribe to our Newsletter </h6>
                             
+                            <!-- kobros -->
+                            <t t-if="alert.IsShown">
+                                <div class="alert alert-success" role="alert" >
+                                    <button type="button" t-on-click="hideAlert" class="ml-2 mb-1 close" aria-label="Close">
+                                        <span aria-hidden="true">&#215;</span>
+                                    </button>
+                                    <p>Thanks for subscribtion</p>
+                                </div>
+                            </t>
+                            <!-- kobros -->
+
                             <form t-on-submit="newsletterSubscribtion" class="footer-newsletter">
                                 <div class="">
                                     <input type="email" name="email" class="form-input" placeholder="Enter your email.." />
@@ -128,8 +125,13 @@ export class Footer extends Component {
         </section>
     `
 
+    static components = {
+        
+    };
+
     setup() {
-        this.toast = useState({});
+        this.alert = useState({});
+        this.alert.IsShown = false;
 
         onWillStart(() => {
             // When the user scrolls down 20px from the top of the document, show the button
@@ -148,15 +150,13 @@ export class Footer extends Component {
     async newsletterSubscribtion(ev) {
         ev.preventDefault();
         const input = ev.target.querySelector("input[name='email']");
-        const toast = document.querySelector("div[class='toast']");
 
         try {
             const response = await fetch("/subscribe/" + input.value);
             const data = await response.json();
             
             if (data.toast_type === "success") {
-                this.toast.content = data.toast_content;
-                $('.toast').toast('show');
+                this.alert.IsShown = true;
             }
             else {
                 throw new Error("Couldn't save the email");
@@ -166,6 +166,10 @@ export class Footer extends Component {
             console.error('An error occurred:', error);
         }
         
+    }
+
+    hideAlert(ev) {
+        this.alert.IsShown = false;
     }
 }
         

@@ -1,7 +1,9 @@
-const { Component, xml } = owl;
+const { Component, xml, useState } = owl;
+
 
 export class ContactForm extends Component {
     static template = xml/* xml */ `
+
         <!-- /contact-form -->
 	    <section class="w3l-contact-main">
 		    <div class="contact-infhny py-2">
@@ -21,30 +23,40 @@ export class ContactForm extends Component {
                         <div class="contact-right col-lg-6 pl-lg-4">
                             <h3>Contact</h3>
                             <h4>Everything Start With A Hello!</h4>
-                            <p>We’re here to answer any questions you may have and create an effective solution for your instructional needs.</p>
+                            <p>We're here to answer any questions you may have and create an effective solution for your instructional needs.</p>
                             
                             <!-- kobros -->
-                            <div class="powr-form-builder" id="f96178c1_1648331684"></div>
+                            <!-- <div class="powr-form-builder" id="f96178c1_1648331684"></div> -->
+
+                            <t t-if="alert.IsShown">
+                                <div class="alert alert-success" role="alert" >
+                                    <button type="button" t-on-click="hideAlert" class="ml-2 mb-1 close" aria-label="Close">
+                                        <span aria-hidden="true">&#215;</span>
+                                    </button>
+                                    <p>Thanks for your message</p>
+                                </div>
+                            </t>
                             <!-- kobros -->
                             
-                            <!-- <form action="https://sendmail.w3layouts.com/submitForm" method="post" class="signin-form mt-lg-5 mt-4">
+                            <form t-on-submit="jsonPostForm" class="signin-form mt-lg-5 mt-4">
                                 <div class="input-grids">
-                                    <input type="text" name="w3lName" placeholder="Full name" class="contact-input" />
-                                    <input type="email" name="w3lSender" placeholder="Your email" class="contact-input" />
-                                    <input type="text" name="w3lSubect" placeholder="Subject" class="contact-input" />
-                                    <input type="number" name="w3lPhone" placeholder="Phone number" class="contact-input" />
+                                    <input type="text" name="name" placeholder="Full name" class="contact-input" />
+                                    <input type="email" name="email" required="" placeholder="Your email" class="contact-input" />
+                                    <input type="text" name="subject" placeholder="Subject" class="contact-input" />
+                                    <input type="number" name="phone" placeholder="Phone number" class="contact-input" />
                                 </div>
                                 <div  class="form-input">
-                                    <textarea name="w3lMessage" placeholder="Type your message here" required=""></textarea>
+                                    <textarea name="message" placeholder="Type your message here" required=""></textarea>
                                 </div>
-                                <div  class="form-input mb-5">
-                                    <label class="container"><p>Send me a copy <a href="#">privacy policy.</a></p>
-                                        <input type="checkbox">
+                                <!-- <div  class="form-input mb-5">
+                                    <label class="container">
+                                        <p>Send me a copy <a href="#">privacy policy.</a></p>
+                                        <input type="checkbox"/>
                                         <span class="checkmark"></span>
                                     </label>
-                                    </div>
+                                </div> -->
                                 <button class="btn submit">Send Message</button>
-                            </form> -->
+                            </form>
 
                         </div><!-- end of col -->
 
@@ -60,6 +72,56 @@ export class ContactForm extends Component {
 	    </section>
 	    <!-- //contact-form -->
     `
+
+    static components = {
+        
+    };
+
+    setup() {
+        this.alert = useState({});
+        this.alert.IsShown = false;
+    }
     
+    async jsonPostForm(ev) {
+        ev.preventDefault();
+        const name = ev.target.querySelector("input[name='name']");
+        const email = ev.target.querySelector("input[name='email']");
+        const subject = ev.target.querySelector("input[name='subject']");
+        const phone = ev.target.querySelector("input[name='phone']");
+        const message = ev.target.querySelector("textarea[name='message']");
+
+        const data_sent = {
+            name: name.value,
+            email: email.value,
+            subject: subject.value,
+            phone: phone.value,
+            message: message.value,
+        };
+
+        try {
+            const response = await fetch("/json_post_form",{
+                headers: {
+                    "Content-type": "application/json",
+                },
+                body: JSON.stringify(data_sent),
+                method: 'POST',
+            });
+            const data_received = await response.json();
+            
+            if (data_received.result) {
+                this.alert.IsShown = true;
+            }
+            else {
+                throw new Error("Couldn't send the email");
+            }
+        }
+        catch (error) {
+            console.error('An error occurred:', error);
+        }
+    }
+
+    hideAlert(ev) {
+        this.alert.IsShown = false;
+    }
 }
 

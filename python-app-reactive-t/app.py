@@ -1,10 +1,14 @@
-from flask import Flask, render_template, make_response, session
+from flask import Flask, render_template, redirect, make_response, request, session
 import json
 import random
 import urllib.request
 
 # session
 from flask_session import Session
+
+# mail
+from flask_mail import Mail, Message
+from datetime import datetime
 
 app = Flask(__name__)
 
@@ -145,7 +149,8 @@ def contact():
 
 @app.route("/subscribe/<email>")
 def subscribe(email):
-    url = "https://web.kobros-tech.com/website_mass_mailing/subscribe"
+    # url = "https://web.kobros-tech.com/website_mass_mailing/subscribe"
+    url = "http://localhost:8069/website_mass_mailing/subscribe"
     args = {
         'list_id': 1,
         'value': email,
@@ -171,6 +176,58 @@ def subscribe(email):
         ('Content-Type', 'application/manifest+json'),
     ])
     return response
+
+
+# Requires that "Less secure app access" be on
+# https://support.google.com/accounts/answer/6010255
+app.config["MAIL_DEFAULT_SENDER"] = "info@kobros-tech.com"
+app.config["MAIL_PASSWORD"] = "Y9R#kT_.qiC.ZvJ"
+app.config["MAIL_PORT"] = 465
+app.config["MAIL_SERVER"] = "smtppro.zoho.com"
+app.config["MAIL_USE_TLS"] = False
+app.config['MAIL_USE_SSL'] = True
+app.config["MAIL_USERNAME"] = "alkobroslymohamed@gmail.com"
+mail = Mail(app)
+
+@app.route('/json_post_form', methods=['POST'])
+def json_post_form():
+    # Get the JSON data from the request
+    data = request.get_json()
+
+    # current date and time
+    now = datetime.now()
+    date_time = now.strftime("%d/%m/%Y, %H:%M:%S")
+
+    message_copy = ""
+
+    if data['name']:
+        message_copy = message_copy + f"Name: {data['name']}"
+    
+    if data['email']:
+        message_copy = message_copy + f"\nEmail: {data['email']}"
+    
+    if data['phone']:
+        message_copy = message_copy + f"\nPhone: {data['phone']}"
+
+    if data['subject']:
+        message_copy = message_copy + f"\nSubject: {data['subject']}"
+    
+    if data['message']:
+        message_copy = message_copy + f"\nMessage: {data['message']}"
+
+    message_copy = message_copy + f"\nDate and Time: {date_time}"
+    notify_message = Message("Notification: Mohamed Alkobrosli", recipients=["info@kobros-tech.com"])
+    notify_message.body = message_copy
+    mail.send(notify_message)
+
+    # Return a success message
+    body = json.dumps({'result': "Message received successfully"})
+    response = make_response(body, [
+        ('Content-Type', 'application/manifest+json'),
+    ])
+    return response
+
+
 
 if __name__ == "__main__":
  app.run(debug=True,host="0.0.0.0")
