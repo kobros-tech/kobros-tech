@@ -23,19 +23,6 @@ export class Translation extends Component {
 
     setup() {
         this.store = useStore();
-
-        // onWillStart(async ()=> {
-        //     const sessionLang = await getLang();
-
-        //     console.log("sessionLang from translate:", sessionLang);
-
-        //     this.store.updateLang(sessionLang);
-        // });
-
-        // onWillPatch(() => {
-        //     console.log("Language is updated:", this.store.lang);
-        // });
-        
     }
 
     async setLang(ev) {        

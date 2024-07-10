@@ -1,5 +1,7 @@
 from flask import Flask, render_template, make_response, session
 import json
+import random
+import urllib.request
 
 # session
 from flask_session import Session
@@ -140,6 +142,35 @@ def checkout():
 @app.route("/contact")
 def contact():
     return render_template("contact.html")
+
+@app.route("/subscribe/<email>")
+def subscribe(email):
+    url = "https://web.kobros-tech.com/website_mass_mailing/subscribe"
+    args = {
+        'list_id': 1,
+        'value': email,
+        'subscription_type': "email",
+    }
+
+    data = {
+        "jsonrpc": "2.0",
+        "method": "call",
+        "params": args,
+        "id": random.randint(0, 1000000000),
+    }
+
+    req = urllib.request.Request(url=url, data=json.dumps(data).encode(), headers={
+        "Content-Type":"application/json",
+    })
+    reply = json.loads(urllib.request.urlopen(req).read().decode('UTF-8'))
+    if reply.get("error"):
+        raise Exception(reply["error"])
+
+    body = json.dumps(reply["result"])
+    response = make_response(body, [
+        ('Content-Type', 'application/manifest+json'),
+    ])
+    return response
 
 if __name__ == "__main__":
  app.run(debug=True,host="0.0.0.0")

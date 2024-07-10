@@ -1,4 +1,4 @@
-const { Component, xml, onWillStart, loadFile } = owl;
+const { Component, xml, onWillStart, useState, loadFile } = owl;
 
 
 function scrollFunction() {
@@ -14,6 +14,21 @@ export class Footer extends Component {
 
     static template = xml/* xml */ `
         <section class="w3l-footer-22-main">
+
+            <!-- toast -->
+            <div aria-live="polite" aria-atomic="true" style="position: relative; min-height: 400px;">
+                <div class="toast" data-autohide="true" data-delay="1000" style="position: absolute; top: 0; right: 0;">
+                    <div class="toast-header">
+                    <strong class="mr-auto">Success</strong>
+                    <button type="button" class="ml-2 mb-1 close" data-dismiss="toast" aria-label="Close">
+                        <span aria-hidden="true">&#215;</span>
+                    </button>
+                    </div>
+                    <div class="toast-body">
+                        <p><t t-out="this.toast.content"/></p>
+                    </div>
+                </div>
+            </div><!-- end of toast -->
             
             <!-- footer-22 -->
             <div class="footer-hny py-5">
@@ -55,14 +70,14 @@ export class Footer extends Component {
                         <div class="sub-one-left col-lg-4 col-md-6 mt-lg-0 mt-md-5">
                             <h6>Subscribe to our Newsletter </h6>
                             
-                            <!-- <form action="#" method="post" class="footer-newsletter">
+                            <form t-on-submit="newsletterSubscribtion" class="footer-newsletter">
                                 <div class="">
                                     <input type="email" name="email" class="form-input" placeholder="Enter your email.." />
                                 </div>
                                 <button type="submit" class="btn">Subscribe</button>
-                            </form> -->
+                            </form>
 
-                            <div class="powr-form-builder" id="bbab5bfa_1719361430"></div><script src="https://www.powr.io/powr.js?platform=html"></script>
+                            <!-- <div class="powr-form-builder" id="bbab5bfa_1719361430"></div><script src="https://www.powr.io/powr.js?platform=html"></script> -->
                         </div><!-- end of col -->
                     
                     </div><!-- end of row -->
@@ -114,10 +129,12 @@ export class Footer extends Component {
     `
 
     setup() {
+        this.toast = useState({});
+
         onWillStart(() => {
             // When the user scrolls down 20px from the top of the document, show the button
             window.onscroll = function () {
-                scrollFunction()
+                scrollFunction();
             };
         });
     }
@@ -126,6 +143,29 @@ export class Footer extends Component {
     topFunction() {
         document.body.scrollTop = 0;
         document.documentElement.scrollTop = 0;
+    }
+
+    async newsletterSubscribtion(ev) {
+        ev.preventDefault();
+        const input = ev.target.querySelector("input[name='email']");
+        const toast = document.querySelector("div[class='toast']");
+
+        try {
+            const response = await fetch("/subscribe/" + input.value);
+            const data = await response.json();
+            
+            if (data.toast_type === "success") {
+                this.toast.content = data.toast_content;
+                $('.toast').toast('show');
+            }
+            else {
+                throw new Error("Couldn't save the email");
+            }
+        }
+        catch (error) {
+            console.error('An error occurred:', error);
+        }
+        
     }
 }
         
