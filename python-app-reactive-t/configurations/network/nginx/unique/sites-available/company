@@ -17,4 +17,8 @@ server {
                 proxy_cache_bypass $http_upgrade;
                 proxy_redirect off;
         }
+
+        # common gzip
+        gzip_types text/css text/scss text/plain text/xml application/xml application/json application/javascript;
+        gzip on;
 }
