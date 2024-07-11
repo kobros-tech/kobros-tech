@@ -55,14 +55,14 @@ export class Footer extends Component {
                         <!-- col -->
                         <div class="sub-one-left col-lg-4 col-md-6 mt-lg-0 mt-md-5">
                             <h6>Subscribe to our Newsletter </h6>
-                            
+
                             <!-- kobros -->
                             <t t-if="alert.IsShown">
                                 <div class="alert alert-success" role="alert" >
                                     <button type="button" t-on-click="hideAlert" class="ml-2 mb-1 close" aria-label="Close">
                                         <span aria-hidden="true">&#215;</span>
                                     </button>
-                                    <p>Thanks for subscribtion</p>
+                                    <p><t t-out="alert.success_message"/></p>
                                 </div>
                             </t>
                             <!-- kobros -->
@@ -132,6 +132,7 @@ export class Footer extends Component {
     setup() {
         this.alert = useState({});
         this.alert.IsShown = false;
+        this.alert.success_message = this.props.success_message;
 
         onWillStart(() => {
             // When the user scrolls down 20px from the top of the document, show the button

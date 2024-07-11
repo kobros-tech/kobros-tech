@@ -1,5 +1,5 @@
-const { Component, xml, useState } = owl;
-
+const { Component, xml, useState, onWillStart } = owl;
+import { t } from "../main.js";
 
 export class ContactForm extends Component {
     static template = xml/* xml */ `
@@ -33,7 +33,7 @@ export class ContactForm extends Component {
                                     <button type="button" t-on-click="hideAlert" class="ml-2 mb-1 close" aria-label="Close">
                                         <span aria-hidden="true">&#215;</span>
                                     </button>
-                                    <p>Thanks for your message</p>
+                                    <p><t t-out="alert.emailMessage"/></p>
                                 </div>
                             </t>
                             <!-- kobros -->
@@ -80,6 +80,10 @@ export class ContactForm extends Component {
     setup() {
         this.alert = useState({});
         this.alert.IsShown = false;
+
+        onWillStart(async () => {
+            this.alert.emailMessage = await t("Thanks for your message");
+        })
     }
     
     async jsonPostForm(ev) {

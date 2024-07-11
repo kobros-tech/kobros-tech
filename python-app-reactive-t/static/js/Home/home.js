@@ -8,6 +8,7 @@ import { Counter6 } from "./Counter6/counter6.js";
 import { Portfolio } from "./Portfolio/portfolio.js";
 import { Counter7 } from "./Counter7/counter7.js";
 import { Footer } from "../Footer/footer.js";
+import { t } from "./main.js";
 
 
 export class Root extends Component {
@@ -20,7 +21,7 @@ export class Root extends Component {
         <Counter6/>
         <Portfolio/>
         <Counter7/>
-        <Footer/>
+        <Footer success_message="alert.success_message"/>
     `
 
     static components = { 
@@ -36,5 +37,13 @@ export class Root extends Component {
     };
 
     homeIsActive = true;
+
+    setup() {
+        this.alert = useState({});
+
+        onWillStart(async () => {
+            this.alert.success_message = await t("Thanks for subscribtion");
+        })
+    }
 
 }

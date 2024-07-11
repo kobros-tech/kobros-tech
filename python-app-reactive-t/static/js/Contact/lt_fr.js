@@ -11,19 +11,31 @@ export const FR_Translations = {
     'Contact': "Contact",
     // 
     'Everything Start With A Hello!': "Tout commence par un bonjour!",
-    'We’re here to answer any questions you may have and create an effective solution for your instructional needs.': "Nous sommes ici pour répondre à toutes vos questions et créer une solution efficace pour vos besoins en matière d'instruction.",
+    'We\'re here to answer any questions you may have and create an effective solution for your instructional needs.': "Nous sommes ici pour répondre à toutes vos questions et créer une solution efficace pour vos besoins en matière d'instruction.",
     'CRM Manager': "Responsable CRM",
     // 
+    'Full name': "Nom complet",
+    'Your email': "Votre email",
+    'Subject': "Sujet",
+    'Phone number': "Numéro de téléphone",
+    'Type your message here': "Tapez votre message ici",
+    'Send Message': "Envoyer le message",
+    // 
+    'We are technology entity which is interested in fixing bugs and issues, applying ideas, administrating systems, building web apps and custom modules for Odoo ERP and Django.': "Nous sommes une entité technologique intéressée par la résolution de bugs et de problèmes, l'application d'idées, l'administration de systèmes, la création d'applications web et de modules personnalisés pour Odoo ERP et Django.",
     'Quick links': "Liens rapides",
     'Careers': "Carrières",
     'Privacy Policy': "Politique de confidentialité",
     'Terms and Conditions': "Conditions générales",
     'Support': "Assistance",
     'Subscribe to our Newsletter': "Inscrivez-vous à notre newsletter",
+    'Thanks for subscribtion': "Merci pour l'abonnement",
+    'Enter your email..': "Entrez votre email..",
+    'Subscribe': "S'abonner",
     '© 2024 kobros-tech. All rights reserved. Design by': "© 2024 kobros-tech. Tous droits réservés. Conception par",
     'Go to top': "Haut de page",
     
-    // '': "",
+    // Dynamic Translation
+    'Thanks for your message': "Merci pour votre message",
     // '': "",
     // '': "",
     // '': "",

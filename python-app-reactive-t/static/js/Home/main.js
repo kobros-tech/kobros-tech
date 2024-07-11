@@ -43,7 +43,7 @@ async function setup() {
         translateFn = (str) => str;
     }
 
-    const app = new App(Root, { dev: true, env, translateFn });
+    const app = new App(Root, { dev: true, env, translateFn, translatableAttributes: ["placeholder"] });
     app.mount(document.body);
 }
 

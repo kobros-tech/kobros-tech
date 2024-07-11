@@ -36,6 +36,9 @@ export const FR_Translations = {
     'Terms and Conditions': "Conditions générales",
     'Support': "Assistance",
     'Subscribe to our Newsletter': "Inscrivez-vous à notre newsletter",
+    'Thanks for subscribtion': "Merci pour l'abonnement",
+    'Enter your email..': "Entrez votre email..",
+    'Subscribe': "S'abonner",
     '© 2024 kobros-tech. All rights reserved. Design by': "© 2024 kobros-tech. Tous droits réservés. Conception par",
     'Go to top': "Haut de page",
 }

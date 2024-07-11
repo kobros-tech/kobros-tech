@@ -1,4 +1,4 @@
-const { Component, xml } = owl;
+const { Component, xml, useState, onWillStart } = owl;
 import { TopHeaderContent } from "../Top_Header_Content/top_header_content.js";
 import { Footer } from "../Footer/footer.js";
 import { InnerHeader } from "../InnerHeader/inner_header.js";
@@ -8,6 +8,8 @@ import { Specification6 } from "./Specification6/specification6.js";
 import { Content7 } from "./Content7/content7.js";
 import { Content8 } from "./Content8/content8.js";
 import { Team } from "./Team/team.js";
+
+import { t } from "./main.js";
 
 export class Root extends Component {
     static template = xml/* xml */ `
@@ -24,7 +26,7 @@ export class Root extends Component {
         <Content8/>
         <Team/>
 
-        <Footer/>
+        <Footer success_message="alert.success_message"/>
     `
 
     static components = { 
@@ -41,5 +43,13 @@ export class Root extends Component {
     }
 
     aboutIsActive = true;
+
+    setup() {
+        this.alert = useState({});
+
+        onWillStart(async () => {
+            this.alert.success_message = await t("Thanks for subscribtion");
+        })
+    }
 }
 

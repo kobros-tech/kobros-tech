@@ -108,12 +108,12 @@ export class BriefSection6 extends Component {
                                     </div>
                                 </div>
 
-                                <div class="content-info-in row">
+                                <!-- <div class="content-info-in row">
                                     <div class="content-gd col-lg-12 ml-2">
                                         <h5 class="hny-title">All of the above package is offered for <strong>only 99.9 USD</strong>, and for specific needs other than odoo it is offered at competitive prices too.</h5>
                                         <h5 class="hny-title">In order to apply tasks, our technical services are offered at <strong>4.9 USD per hour</strong> only.</h5>    
                                     </div>
-                                </div>
+                                </div> -->
                             
                             </div><!-- end of row -->
                         
